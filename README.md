@@ -1,42 +1,60 @@
 # TikTok Activity Data Scraper
 
-This takes the data export you can request from TikTok, looks up every video you liked, and turns what it finds into one HTML page of the creators, hashtags and topics you watch the most. Hashtags get grouped into about 600 topics, so #gymtok, #workout and #fitness all count toward Fitness. Many also get a specific detail, like Golden Retriever under Dogs.
+This tool turns your TikTok data export into a self-contained HTML report of the creators, hashtags, sounds, and topics you watch most. Hashtags map to about 645 topics through a 50,300-tag lookup table, so `#gymtok`, `#workout`, and `#fitness` all count toward Fitness, and specific tags also record a detail such as Golden Retriever under Dogs.
 
 ## Setup
 
-It needs Python 3.11 or newer.
+Python 3.11 or newer is required.
 
 ```bash
 git clone https://github.com/SomethingObvious/tiktok-activity-data-scraper.git
 cd tiktok-activity-data-scraper
 python -m venv .venv
-source .venv/bin/activate   # .venv\Scripts\activate on Windows
+source .venv/bin/activate   # PowerShell on Windows: .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-Request your data in the app under Settings and privacy, Account, Download your data, and pick JSON, because the TXT export does not work. Once it arrives, put user_data_tiktok.json in the repo root.
+Request your data in the TikTok app under Settings and privacy, Account, Download your data, and pick JSON rather than TXT. Drop either `user_data_tiktok.json` or the downloaded `TikTok_Data_*.zip` directly into the repo root (both are git-ignored).
 
-TikTok puts a bot challenge in front of every post page, so you also need cookies from a browser where you are logged in. In the developer tools' Network tab, click any TikTok request and copy its Cookie header into a file called cookies.txt, which git already ignores. A file from a "Get cookies.txt" extension works too, and so does the TIKTOK_COOKIE environment variable.
+TikTok places a bot challenge in front of every post page, so scraping requires cookies from a browser session where you are logged in. In DevTools' Network tab, copy the `Cookie` header from any TikTok request into `cookies.txt` (git ignores it automatically), export a Netscape `cookies.txt` file, or set the `TIKTOK_COOKIE` environment variable.
 
 ## Running It
 
+`pipeline.py` automatically picks up the newest `user_data_tiktok.json` or `TikTok_Data_*.zip` and `cookies.txt` from the current folder or repo root when you omit `--input` and `--cookies`.
+
 ```bash
-python pipeline.py --cookies cookies.txt       # scrape, count and report
-python pipeline.py --cookies cookies.txt --limit 500 --open
-python pipeline.py --skip-scrape               # redo everything after the scrape
+python pipeline.py --doctor                     # offline check of export, cookies, and progress
+python pipeline.py --open                       # scrape, tally, and open the HTML report
+python pipeline.py --limit 500 --open           # scrape only your 500 most recent likes
+python pipeline.py --source likes,favorites     # scrape both liked and bookmarked videos
+python pipeline.py --skip-scrape --open         # rebuild CSVs, analytics, and report locally
+python pipeline.py --export-only --open         # instant zero-cookie report from your export alone
 ```
 
-The report ends up at processed_data/activity_report.html, and each step is its own script with a --help if you only want to run one again.
+Useful optional flags on `pipeline.py`: `--since YYYY-MM-DD`, `--until YYYY-MM-DD`, `--recheck-unavailable`, `--tz America/Toronto` (or `local`, `UTC-5`), `--sqlite` (writes a searchable `activity.db`), `--excel-safe` (prefixes formula characters in every generated CSV), `--label-dry-run` (previews labelling batch and token counts), and `--include-export` (adds private watch, search, comment, and following sections to the HTML report). With `--export-only`, the HTML report renders only those export sections. Every underlying script also supports `--help` if you want to run one stage on its own.
 
-For your own analysis, scraper_data/scraper_output/post_data.json has every liked post with the date you liked it, and unavailable.json next to it lists the deleted and private ones, which reruns skip. The count step also writes scraper_data/post_processing/posts.csv with one row per post and its topics and details, for Excel or pandas (createTime there is UTC).
+On Windows PowerShell, set environment variables with `$env:NAME = "..."` and single-quote raw `Cookie` headers because semicolons separate PowerShell statements:
 
-The scrape goes about one post every 2 seconds, so 5,000 likes take around three hours. TikTok does not let it go faster for long without the bot challenge. It saves as it goes, and if it stops partway (or you press Ctrl+C) the next run picks up where it left off. When the challenge does show up, it waits a minute and carries on, and waits longer each time it comes back. It gives up after about 15 minutes of that, which usually means the cookies have expired.
+```powershell
+.\.venv\Scripts\Activate.ps1
+$env:TIKTOK_COOKIE = 'sessionid=...; ttwid=...'
+$env:LABEL_API_KEY = "sk-ant-..."
+python pipeline.py --doctor
+```
+
+The report lands at `processed_data/activity_report.html` and makes no external network requests. For downstream analysis in Excel, pandas, or SQL, the pipeline saves:
+
+- `scraper_data/scraper_output/post_data.json`: every scraped video or photo carousel with metadata, stats, audio, POI, mentions, stickers, and timestamps (`likedAt` and `createTime` are UTC).
+- `scraper_data/scraper_output/unavailable.json`: deleted and private posts skipped on later runs (plus `failed.json` if any requests failed).
+- `scraper_data/post_processing/posts.csv`, `creators.csv`, `topics_summary.csv`, `analytics_summary.json`, and (with `--sqlite`) `activity.db`. Note that Excel rounds 19-digit numbers, so import the `id` column as text if you edit `posts.csv` in Excel.
+
+Scraping runs at about one post every two seconds, so 5,000 likes take roughly three hours because TikTok rate-limits faster bursts. Progress saves periodically and on Ctrl+C, so later runs resume where the previous run stopped. If a challenge appears, the scraper backs off with increasing cooldowns and stops after roughly 15 minutes of continuous blocks (usually a sign of expired cookies). Partial progress is kept, and `python pipeline.py --skip-scrape --open` renders what has been collected so far.
 
 ## Your Own Topics
 
-The labels come from post_processing/topics.csv, which gives about 50,000 of the most used hashtags a topic and, where there is one, a detail. Tags like #fyp that say nothing about the video are marked FILLER. A tag that is not in it shows up in the report as itself, and every run lists those in scraper_data/post_processing/unlabelled_tags.csv, most used first.
+Labels come from `post_processing/topics.csv`, which maps over 50,300 hashtags to a topic and optional detail. Generic tags like `#fyp` are marked `FILLER`. Posts without topic-bearing hashtags still get multi-signal fallback topics in `posts.csv` (recorded in `topicSource` as `hashtag`, `diversification`, `entity`, `caption`, `llm`, `unlabelled`, or `none`) and in the report's Topics (All Signals) section. Unknown hashtags are listed in `scraper_data/post_processing/unlabelled_tags.csv`, most frequent first.
 
-To label them yourself, fill in the topic (and the detail if you want one) on the rows you care about, save the file as my_topics.csv in the repo root, and run `python pipeline.py --skip-scrape` again. Your rows win over the shipped ones, so the same file also changes a label you disagree with. Rows with no topic are skipped, and a topic can be any name you like.
+To add or override labels by hand, save rows in `my_topics.csv` at the repo root (git-ignored) and re-run `python pipeline.py --skip-scrape`. Rows in `my_topics.csv` override the shipped table, and blank-topic rows are skipped without being deleted when you later run `--label`.
 
 ```csv
 tag,topic,detail
@@ -45,27 +63,27 @@ sza,R&B,SZA
 fyp,FILLER,
 ```
 
-To have a model do it, add `--label`, which works with any server that speaks the chat completions API, hosted or local. It sends each unknown tag and the tags it was posted with, 100 at a time, and adds the answers to my_topics.csv after each batch, where you can check and change them. A later run only asks about new tags.
-
-LABEL_BASE_URL, LABEL_MODEL and LABEL_API_KEY pick the server, the model and its key (set them with `$env:NAME = "..."` in PowerShell). The defaults use claude-haiku-5-5, which labels about 2,500 tags for a few cents, and a local model costs nothing and needs no key.
+To label unknown hashtags with a model, pass `--label` (add `--min-posts 2` to skip one-off tags). That step speaks the chat completions API, defaulting to Anthropic (`https://api.anthropic.com/v1` and `claude-haiku-5-5`). Set `LABEL_BASE_URL`, `LABEL_MODEL`, and `LABEL_API_KEY` to point at any hosted or local server (in PowerShell, use `$env:NAME = "..."`). On official HTTPS Anthropic or OpenAI hosts, `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` are also checked if `LABEL_API_KEY` is unset. Results append to `my_topics.csv` after every batch. Adding `--label-posts` also sends captions, sound titles, and suggested words of still-unclassified posts to the model and caches results in `my_post_topics.json` (cap with `--max-posts`).
 
 ```bash
-export LABEL_API_KEY=...     # a key for the default
-python pipeline.py --skip-scrape --label
+export LABEL_API_KEY=...
+python pipeline.py --skip-scrape --label --min-posts 2
 
-export LABEL_BASE_URL=http://localhost:11434/v1   # or any other server, like Ollama here
+export LABEL_BASE_URL=http://localhost:11434/v1
 export LABEL_MODEL=llama3.2
-python pipeline.py --skip-scrape --label
+# Ollama defaults to a 4k context window on smaller GPUs. Raise it or lower --label-batch-size.
+export OLLAMA_CONTEXT_LENGTH=8192
+python pipeline.py --skip-scrape --label --label-batch-size 40
 ```
 
-## What It Won't Do
+## Limits
 
-It will not log in for you, get past the bot challenge without your cookies, or download any videos. TikTok changes its page markup now and then, and the posts come back empty with a warning when it does. Running `python tiktok_post_scraper.py --parse-html page.html` on a saved post page is the quickest way to see what broke. A hashtag outside the topic table only gets a topic when it starts or ends with one the table knows (#makeuptips counts as Makeup), so a niche tag mostly stays as itself unless you run `--label`.
+This project will not log into TikTok for you, bypass bot challenges without valid cookies, or download video files. TikTok occasionally changes its page markup. Running `python tiktok_post_scraper.py --parse-html page.html` against a saved post page is the fastest way to inspect parser errors.
 
 ## Tests
 
-None of the tests touch the network.
+All tests run offline without touching TikTok.
 
 ```bash
-for test in tests/test_*.py; do python -m "tests.$(basename "$test" .py)"; done
+python -c "import glob, pathlib, subprocess, sys; [subprocess.run([sys.executable, '-m', 'tests.' + pathlib.Path(t).stem], check=True) for t in sorted(glob.glob('tests/test_*.py'))]"
 ```

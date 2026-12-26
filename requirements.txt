@@ -1,6 +1,6 @@
-httpx[http2]
-jmespath
-loguru
-parsel
-tenacity
-tqdm
+httpx[http2]>=0.27,<1
+loguru>=0.7,<1
+parsel>=1.9,<2
+tenacity>=8.2,<10
+tqdm>=4.66,<5
+tzdata>=2024.1; sys_platform == "win32"

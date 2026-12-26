@@ -250,6 +250,537 @@ def test_label_unknown_stops_when_the_model_does() -> None:
         assert not path.exists() or load_topics(path) == {}
 
 
+def test_hashtags_of_reads_top_level_challenges_desc_and_mentions() -> None:
+    from post_processing.post_data_collection import hashtags_of, mentions_of
+
+    p1 = {
+        "contents": None,
+        "textExtra": [{"hashtagName": "Café"}, {"userUniqueId": "ChefOne"}],
+        "challenges": [{"title": "Baking"}],
+    }
+    assert hashtags_of(p1) == ["café", "baking"]
+    assert mentions_of(p1) == ["chefone"]
+
+    p2 = {"desc": "Made with @friend #Sourdough #bread"}
+    assert hashtags_of(p2) == ["sourdough", "bread"]
+    assert mentions_of(p2) == ["friend"]
+
+
+def test_label_for_regression_suite_against_shipped_table() -> None:
+    topics = load_topics(TOPICS_FILE)
+    cases = [
+        ("dog_lover", "Dogs"),
+        ("golden_retriever", "Dogs"),
+        ("goldenretrieverpuppy", "Dogs"),
+        ("ramenlover", "Asian Food"),
+        ("studyguide", "Studying"),
+        ("fypdogs", "Dogs"),
+        ("viralrecipes", "Cooking"),
+        ("trending2025", FILLER),
+        ("trending2026", FILLER),
+        ("trendqzxw", FILLER),
+        ("café", "Coffee Shops and Cafes"),
+        ("10K?", "Content Creation"),
+        ("R&B", "R&B"),
+        ("elden_ring", "Video Games"),
+        ("anthropic", "Artificial Intelligence"),
+        ("claude", "Artificial Intelligence"),
+        ("balatro", "Video Games"),
+        ("blackmythwukong", "Video Games"),
+        ("haaland", "Football (Soccer)"),
+        ("refactoring", None),
+        ("tinkering", None),
+        ("deadline", None),
+        ("stemcell", None),
+        ("overclock", None),
+        ("darkmode", None),
+        ("roadmap", None),
+        ("atlas", None),
+        ("discuss", None),
+        ("compass", None),
+        ("fyodor", None),
+        ("shadowban", FILLER),
+    ]
+    for tag, expected in cases:
+        got = label_for(tag, topics)
+        got_topic = got[0] if got else None
+        assert got_topic == expected, f"{tag}: expected {expected!r}, got {got!r}"
+
+
+def test_shipped_topics_table_invariants() -> None:
+    import re
+    from collections import defaultdict
+
+    topics = load_topics(TOPICS_FILE)
+    assert len(topics) > 50300
+    by_norm: dict[tuple[str, str], set[str]] = defaultdict(set)
+    for tag, (topic, detail) in topics.items():
+        if topic == FILLER:
+            assert detail == "", f"FILLER tag {tag!r} has detail {detail!r}"
+        if detail:
+            by_norm[(topic, re.sub(r"[\W_]+", "", detail.lower()))].add(detail)
+    dups = {k: v for k, v in by_norm.items() if len(v) > 1}
+    assert not dups, f"Within-topic detail duplicates: {dups}"
+
+
+def test_filler_detail_never_leaks_and_multi_signal_classifies_zero_hashtag_posts() -> None:
+    from post_processing.post_data_collection import TopicMatcher, classify_post_extended, labels_of
+
+    dirty_topics = {"fyp": (FILLER, "Should Not Leak"), "dogs": ("Dogs", "")}
+    assert labels_of({"contents": [{"textExtra": [{"hashtagName": "fyp"}]}]}, dirty_topics) == (
+        [],
+        [],
+    )
+
+    matcher = TopicMatcher(load_topics(TOPICS_FILE))
+    post_div = {"id": "10", "diversificationLabels": ["Cooking"], "contents": []}
+    topics_out, _, source = classify_post_extended(post_div, matcher)
+    assert topics_out == ["Cooking"] and source == "diversification"
+
+    post_poi = {"id": "11", "poi": {"category": "Coffee Shop"}, "contents": []}
+    topics_out, _, source = classify_post_extended(post_poi, matcher)
+    assert topics_out == ["Coffee Shops and Cafes"] and source == "entity"
+
+    post_cap = {"id": "12", "desc": "My golden retriever loves walks", "contents": []}
+    topics_out, details_out, source = classify_post_extended(post_cap, matcher)
+    assert "Dogs" in topics_out and "Golden Retriever" in details_out and source == "caption"
+
+
+def test_parse_labels_handles_think_blocks_fences_and_pipes() -> None:
+    from post_processing.post_data_collection import parse_labels
+
+    reply = (
+        "<think>reasoning here</think>\n```tsv\n"
+        "- #PupCup \t dogs \t Puppuccino\n"
+        "zzqx | FILLER | stray\n"
+        "```\n"
+    )
+    parsed = parse_labels(reply, ["pupcup", "zzqx"], {"Dogs"})
+    assert parsed == {"pupcup": ("Dogs", "Puppuccino"), "zzqx": (FILLER, "")}
+
+
+def test_ask_model_does_not_leak_vendor_key_to_third_party_host() -> None:
+    sent: list[httpx.Request] = []
+
+    def server(request: httpx.Request) -> httpx.Response:
+        sent.append(request)
+        return httpx.Response(200, json={"choices": [{"message": {"content": "ok"}}]})
+
+    client = httpx.Client(transport=httpx.MockTransport(server))
+    for bad_url in ("http://192.168.1.50:11434/v1", "http://api.anthropic.com/v1"):
+        env_bad = {
+            "LABEL_BASE_URL": bad_url,
+            "ANTHROPIC_API_KEY": "sk-ant-secret",
+            "OPENAI_API_KEY": "sk-openai-secret",
+        }
+        with mock.patch.dict(os.environ, env_bad, clear=True):
+            ask = ask_model(client)
+            assert ask("sys", "user") == "ok"
+    assert "authorization" not in sent[0].headers
+    assert "authorization" not in sent[1].headers  # refuses cleartext HTTP even for official host
+
+    env_anthropic = {
+        "LABEL_BASE_URL": "https://api.anthropic.com/v1",
+        "ANTHROPIC_API_KEY": "sk-ant-secret",
+    }
+    with mock.patch.dict(os.environ, env_anthropic, clear=True):
+        ask = ask_model(client)
+        assert ask("sys", "user") == "ok"
+    assert sent[2].headers["authorization"] == "Bearer sk-ant-secret"
+
+
+def test_resolve_tz_handles_invalid_and_out_of_range_values() -> None:
+    from post_processing.post_data_collection import _resolve_tz
+
+    _, label = _resolve_tz("UTC-5")
+    assert label == "UTC-5"
+    for bad in ("../etc/passwd", "/abs/path", "+15", "UTC+99"):
+        _, fallback = _resolve_tz(bad)
+        assert fallback == "UTC"
+
+
+def test_main_sqlite_excel_safe_and_export_only() -> None:
+    import sqlite3
+
+    post = {
+        "id": "500",
+        "desc": "@friend =SUM(1,2)",
+        "createTime": 1723073280,
+        "likedAt": "2024-08-08 01:00:00",
+        "author": {
+            "uniqueId": "chef",
+            "nickname": '=HYPERLINK("http://evil","x")',
+            "verified": True,
+            "followerCount": 50000,
+        },
+        "stats": {"playCount": 10000, "diggCount": 1200, "collectCount": 300},
+        "music": {"title": "Beat", "authorName": "DJ", "original": True},
+        "video": {"duration": 25},
+        "contents": [{"textExtra": [{"hashtagName": "cooking"}]}],
+    }
+    export = {
+        "Your Activity": {
+            "Watch History": {
+                "VideoList": [{"Date": "2024-08-08 01:00:00", "Link": "https://x/video/500"}]
+            },
+            "Search History": {
+                "SearchList": [{"Date": "2024-08-08 01:05:00", "SearchTerm": "pasta"}]
+            },
+            "Following": {"Following": [{"Date": "2024-01-01 00:00:00", "UserName": "other"}]},
+        }
+    }
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "post_data.json").write_text(json.dumps([post]), encoding="utf-8")
+        (root / "export.json").write_text(json.dumps(export), encoding="utf-8")
+        main(
+            [
+                "--input",
+                str(root / "post_data.json"),
+                "--output-dir",
+                str(root / "out"),
+                "--export",
+                str(root / "export.json"),
+                "--excel-safe",
+                "--sqlite",
+                "--tz",
+                "UTC-5",
+            ]
+        )
+        with (root / "out" / "posts.csv").open(encoding="utf-8-sig", newline="") as file:
+            row = next(csv.DictReader(file))
+        assert row["desc"].startswith("'@friend")
+        summary = json.loads((root / "out" / "analytics_summary.json").read_text(encoding="utf-8"))
+        assert summary["overview"]["totalPosts"] == 1
+        assert summary["exportActivity"]["counts"]["searches"] == 1
+        assert (root / "out" / "creators.csv").is_file()
+        with (root / "out" / "creators.csv").open(encoding="utf-8-sig", newline="") as file:
+            creator_row = next(csv.DictReader(file))
+        assert creator_row["nickname"].startswith("'=HYPERLINK")
+        assert (root / "out" / "topics_summary.csv").is_file()
+        conn = sqlite3.connect(root / "out" / "activity.db")
+        try:
+            assert conn.execute("SELECT COUNT(*) FROM posts").fetchone()[0] == 1
+            assert conn.execute("SELECT COUNT(*) FROM export_searches").fetchone()[0] == 1
+        finally:
+            conn.close()
+
+
+def test_main_rejects_raw_export_passed_as_input() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "user_data_tiktok.json").write_text(
+            json.dumps({"Activity": {"Like List": {}}}), encoding="utf-8"
+        )
+        try:
+            main(
+                ["--input", str(root / "user_data_tiktok.json"), "--output-dir", str(root / "out")]
+            )
+        except SystemExit as exc:
+            assert exc.code == 1
+        else:
+            raise AssertionError("passing raw export to --input should exit with 1")
+
+
+def test_diversification_and_poi_maps_and_matcher_hardening() -> None:
+    from post_processing.diversification_map import (
+        DIVERSIFICATION_TO_TOPIC,
+        POI_CATEGORY_TO_TOPIC,
+        map_poi_category,
+    )
+    from post_processing.post_data_collection import (
+        TopicMatcher,
+        append_topics,
+        classify_post_extended,
+        compute_analytics,
+        hashtags_of,
+        mentions_of,
+    )
+
+    topics = load_topics(TOPICS_FILE)
+    valid_topics = {topic for topic, _ in topics.values()}
+    for k, v in DIVERSIFICATION_TO_TOPIC.items():
+        assert v in valid_topics, f"DIVERSIFICATION_TO_TOPIC[{k!r}] -> {v!r} missing in topics.csv"
+    for k, v in POI_CATEGORY_TO_TOPIC.items():
+        assert v in valid_topics, f"POI_CATEGORY_TO_TOPIC[{k!r}] -> {v!r} missing in topics.csv"
+
+    assert map_poi_category("Barber Shop") == "Barbers and Haircuts"
+    assert map_poi_category("Theme Park") == "Theme Parks"
+    assert map_poi_category("Parking Lot") is None
+    assert map_poi_category("Small Business") is None
+
+    # Adjacent hashtags, emoji prefix, pure digit #1, trailing period on @mention.
+    assert hashtags_of({"desc": "😂#cats#dogs rank #1"}) == ["cats", "dogs"]
+    assert mentions_of({"desc": "Thanks @friend."}) == ["friend"]
+
+    # Filler guards & year suffixes.
+    assert label_for("forum", topics) != (FILLER, "")
+    assert label_for("trendyol", topics) != (FILLER, "")
+    assert label_for("dogs2025", topics) == ("Dogs", "")
+    assert label_for("gym2026", topics) is not None and label_for("gym2026", topics)[0] == "Fitness"
+
+    # Caption matcher doesn't mislabel ordinary English sentences.
+    matcher = TopicMatcher(topics)
+    assert matcher.match_phrase_text("The boys went out last night") == []
+    assert matcher.match_phrase_text("What a good girl") == []
+
+    # Name-only post falls through to diversificationLabels.
+    name_post = {
+        "id": "88",
+        "contents": [{"textExtra": [{"hashtagName": "aaron"}]}],
+        "diversificationLabels": ["Cooking"],
+    }
+    ext_t, _, src = classify_post_extended(name_post, matcher)
+    assert ext_t == ["Cooking"] and src == "diversification"
+
+    # Per-topic details stay with their own topic in topics_summary & missing months are filled.
+    posts = [
+        {
+            "id": "1",
+            "likedAt": "2025-01-15 10:00:00",
+            "contents": [
+                {"textExtra": [{"hashtagName": "goldenretriever"}, {"hashtagName": "baking"}]}
+            ],
+        },
+        {
+            "id": "2",
+            "likedAt": "2025-03-15 10:00:00",
+            "contents": [{"textExtra": [{"hashtagName": "dogs"}]}],
+        },
+    ]
+    counts = count_frequencies(posts, topics, matcher=matcher)
+    summary, _, topics_rows = compute_analytics(posts, counts, matcher)
+    by_topic = {r["topic"]: r for r in topics_rows}
+    assert "Golden Retriever" in by_topic["Dogs"]["topDetails"]
+    assert "Golden Retriever" not in by_topic["Baking"]["topDetails"]
+    assert list(summary["temporal"]["likesByMonth"]) == ["2025-01", "2025-02", "2025-03"]
+    assert summary["temporal"]["likesByMonth"]["2025-02"] == 0
+
+    # append_topics preserves blank-topic rows and extra columns, and refuses headerless files.
+    with tempfile.TemporaryDirectory() as tmp:
+        p = Path(tmp) / "my_topics.csv"
+        p.write_text("tag,topic,detail,posts\nunlabelled_one,,,5\n", encoding="utf-8")
+        append_topics(p, {"pupcup": ("Dogs", "Puppuccino")})
+        raw_text = p.read_text(encoding="utf-8")
+        assert "unlabelled_one,,,5" in raw_text
+        assert "pupcup,Dogs,Puppuccino," in raw_text
+
+        bad = Path(tmp) / "bad.csv"
+        bad.write_text("dogs,Dogs,\n", encoding="utf-8")
+        try:
+            append_topics(bad, {"cat": ("Cats", "")})
+        except ValueError as exc:
+            assert "header" in str(exc)
+        else:
+            raise AssertionError("headerless file should raise ValueError")
+
+        # Semicolon-delimited CSV keeps semicolons on append so labels reload cleanly.
+        semi = Path(tmp) / "semi.csv"
+        semi.write_text("tag;topic;detail\ndogs;Dogs;\n", encoding="utf-8")
+        append_topics(semi, {"pupcup": ("Dogs", "Puppuccino")})
+        assert load_topics(semi) == {"dogs": ("Dogs", ""), "pupcup": ("Dogs", "Puppuccino")}
+
+    # Non-ASCII API key is rejected cleanly without echoing it.
+    client = httpx.Client(transport=httpx.MockTransport(lambda _r: httpx.Response(200)))
+    with mock.patch.dict(os.environ, {"LABEL_API_KEY": "sk-secret…"}, clear=True):
+        ask = ask_model(client)
+        assert ask("sys", "user") is None
+
+    # SQLite post_topics keeps each detail with its own topic.
+    import sqlite3
+
+    from post_processing.post_data_collection import write_sqlite
+
+    with tempfile.TemporaryDirectory() as tmp:
+        db_path = Path(tmp) / "activity.db"
+        multi_post = {
+            "id": "999",
+            "contents": [
+                {"textExtra": [{"hashtagName": "goldenretriever"}, {"hashtagName": "bmw"}]}
+            ],
+        }
+        write_sqlite([multi_post], [], matcher, db_path)
+        conn = sqlite3.connect(db_path)
+        try:
+            rows_db = dict(conn.execute("SELECT topic, detail FROM post_topics").fetchall())
+        finally:
+            conn.close()
+        assert rows_db.get("Dogs") == "Golden Retriever"
+        assert "Golden Retriever" not in (rows_db.get("Cars") or "")
+
+
+def test_ask_model_retries_529_and_persists_max_tokens() -> None:
+    calls: list[dict] = []
+
+    def server(request: httpx.Request) -> httpx.Response:
+        body = json.loads(request.content)
+        calls.append(body)
+        if "max_completion_tokens" in body:
+            return httpx.Response(400, text="unknown parameter: max_completion_tokens")
+        if len(calls) == 2:
+            return httpx.Response(529, text="overloaded", headers={"Retry-After": "0"})
+        return httpx.Response(200, json={"choices": [{"message": {"content": "ok"}}]})
+
+    client = httpx.Client(transport=httpx.MockTransport(server))
+    with mock.patch.dict(os.environ, {"LABEL_BASE_URL": "http://localhost:11434/v1"}, clear=True):
+        ask = ask_model(client, retries=3)
+        assert ask("sys", "batch1") == "ok"
+        assert ask("sys", "batch2") == "ok"
+    # Second batch goes straight to max_tokens without another 400.
+    assert "max_tokens" in calls[-1] and "max_completion_tokens" not in calls[-1]
+
+
+def test_redteam_type_chaos_security_multisource_and_append() -> None:
+    from post_processing.diversification_map import map_diversification_label, map_poi_category
+    from post_processing.post_data_collection import (
+        TopicMatcher,
+        _parse_iso_datetime,
+        append_topics,
+        compute_analytics,
+        csv_row,
+        parse_labels,
+        write_sqlite,
+        write_unlabelled,
+    )
+
+    # 1. Type-chaos resilience: scalar ints/lists/dicts in every field never crash.
+    chaos_post = {
+        "id": "chaos1",
+        "desc": ["not", "a", "str"],
+        "suggestedWords": 5,
+        "contents": 42,
+        "anchors": 123,
+        "hashtags": "cats",
+        "sources": "likes",
+        "diversificationLabels": "Comedy",
+        "author": {"uniqueId": ["bad"], "followerCount": [100], "verified": "false"},
+        "video": {"duration": [30]},
+        "music": {"title": ["song"]},
+        "textLanguage": ["en"],
+        "locationCreated": {"country": "US"},
+        "isAd": "false",
+        "isAigc": "0",
+        "stats": {"playCount": -500, "diggCount": 10},
+    }
+    topics = load_topics(TOPICS_FILE)
+    matcher = TopicMatcher(topics)
+    counts = count_frequencies([chaos_post, None], topics, matcher=matcher)  # type: ignore[list-item]
+    assert counts["uniqueId"]["Unknown"] == 1
+    row = csv_row(chaos_post, topics, matcher=matcher)
+    assert row["hashtags"] == "" and row["sources"] == ""
+    summary, creators, _ = compute_analytics([chaos_post], counts, matcher)
+    assert summary["overview"]["adPct"] == 0.0 and summary["overview"]["aigcPct"] == 0.0
+    assert summary["overview"]["medianPlays"] is None
+
+    with tempfile.TemporaryDirectory() as tmp:
+        write_sqlite([chaos_post], creators, matcher, Path(tmp) / "chaos.db")
+
+    # 2. ISO-8601 timezone offset is converted accurately to UTC (not truncated).
+    dt = _parse_iso_datetime("2025-06-15T23:30:00-05:00")
+    assert dt is not None and dt.strftime("%Y-%m-%d %H:%M:%S") == "2025-06-16 04:30:00"
+
+    # 3. Multi-source non-like post (favoritedAt only) still drives temporal analytics.
+    fav_post = {
+        "id": "fav1",
+        "favoritedAt": "2026-03-10 15:00:00",
+        "createTime": 1773000000,
+        "author": {"uniqueId": "baker"},
+        "contents": [{"textExtra": [{"hashtagName": "sourdough"}]}],
+    }
+    fav_counts = count_frequencies([fav_post], topics, matcher=matcher)
+    fav_summary, fav_creators, _ = compute_analytics([fav_post], fav_counts, matcher)
+    assert fav_summary["temporal"]["likesByMonth"] == {"2026-03": 1}
+    assert fav_creators[0]["firstLikedAt"] == "2026-03-10 15:00:00"
+
+    # 4. --excel-safe escapes unlabelled_tags.csv AND leading-space / leading-newline formulas.
+    with tempfile.TemporaryDirectory() as tmp:
+        u_path = Path(tmp) / "unlabelled.csv"
+        write_unlabelled(
+            Counter({'=hyperlink("http://evil","x")': 2, " =SUM(1,2)": 1}),
+            u_path,
+            excel_safe=True,
+        )
+        raw_u = u_path.read_text(encoding="utf-8-sig")
+        assert "'=hyperlink" in raw_u and "' =SUM(1,2)" in raw_u
+
+        # 5. Reordered columns and 2-column CSVs preserve column mapping on append_topics.
+        reord = Path(tmp) / "reord.csv"
+        reord.write_text("topic,tag,detail\nDogs,oldtag,Pug\n", encoding="utf-8")
+        append_topics(reord, {"newtag": ("Cats", "Tabby")})
+        assert load_topics(reord) == {"oldtag": ("Dogs", "Pug"), "newtag": ("Cats", "Tabby")}
+
+        two_col = Path(tmp) / "two.csv"
+        two_col.write_text("tag,topic\noldtag,Dogs\n", encoding="utf-8")
+        append_topics(two_col, {"newtag": ("Cats", "Tabby")})
+        assert load_topics(two_col) == {"oldtag": ("Dogs", ""), "newtag": ("Cats", "")}
+
+        # 6. UTF-16 topics.csv loads cleanly, while ANSI/cp1252 is rejected before --label append.
+        u16 = Path(tmp) / "u16.csv"
+        u16.write_bytes("tag,topic,detail\noldtag,Dogs,Pug\n".encode("utf-16"))
+        assert load_topics(u16) == {"oldtag": ("Dogs", "Pug")}
+
+        ansi = Path(tmp) / "ansi.csv"
+        ansi.write_bytes("tag,topic,detail\ncafé,Coffee,\n".encode("cp1252"))
+        ansi_calls = 0
+
+        def _should_not_run(_s: str, _t: str) -> str:
+            nonlocal ansi_calls
+            ansi_calls += 1
+            return "犬\tDogs\t"
+
+        try:
+            label_unknown(Counter({"犬": 1}), [], topics, ansi, _should_not_run)
+        except ValueError as exc:
+            assert "UTF-8" in str(exc) and ansi_calls == 0
+        else:
+            raise AssertionError("ANSI/cp1252 CSV should be rejected before any model call")
+
+    # 7. Unclosed <think> and 4-column pipe tables parse safely.
+    assert parse_labels("<think>\nt1\tCats\tWrong", ["t1"], {"Cats"}) == {}
+    assert parse_labels("| t1 | Dogs | Pug | extra |", ["t1"], {"Dogs"}) == {"t1": ("Dogs", "Pug")}
+
+    # 8. ask_model refuses remote cleartext HTTP with key, control chars, and handles list content.
+    client = httpx.Client(
+        transport=httpx.MockTransport(
+            lambda _r: httpx.Response(
+                200,
+                json={
+                    "choices": [
+                        {"message": {"content": [{"type": "text", "text": "t1\tDogs\t"}]}}
+                    ]
+                },
+            )
+        )
+    )
+    with mock.patch.dict(
+        os.environ,
+        {"LABEL_BASE_URL": "http://api.anthropic.com/v1", "LABEL_API_KEY": "sk-secret"},
+        clear=True,
+    ):
+        assert ask_model(client)("sys", "u") is None
+    with mock.patch.dict(
+        os.environ,
+        {"LABEL_BASE_URL": "https://api.anthropic.com/v1", "LABEL_API_KEY": "sk-a\r\nX: y"},
+        clear=True,
+    ):
+        assert ask_model(client)("sys", "u") is None
+    with mock.patch.dict(
+        os.environ,
+        {"LABEL_BASE_URL": "http://localhost:11434/v1"},
+        clear=True,
+    ):
+        assert ask_model(client)("sys", "u") == "t1\tDogs\t"
+
+    # 9. Taxonomy & diversification/POI improvements.
+    assert label_for("c++", topics) == (FILLER, "")
+    assert label_for("f12025", topics) is not None
+    assert label_for("2025dogs", topics) == ("Dogs", "")
+    assert map_diversification_label("Lip-sync") == "Lip Sync"
+    assert map_diversification_label(None) is None  # type: ignore[arg-type]
+    assert map_poi_category("Sushi Bar") == "Asian Food"
+    assert map_poi_category("Park Avenue Dentist") is None
+
+
 if __name__ == "__main__":
     for _name, _case in sorted(globals().items()):
         if _name.startswith("test_"):

@@ -32,8 +32,16 @@ Thumbs.db
 # Project data dumps (scraper input/output, not source)
 /scraper_data/
 /processed_data/
-user_data_tiktok.json
+user_data*.json
+TikTok_Data_*.zip
+*tiktok*.zip
+my_topics.csv
+my_post_topics.json
+*.db
 
-# Session cookies are secrets.
+# Session cookies and API keys are secrets.
 cookies.txt
+*cookies*.txt
+*cookies*.json
 *.cookies
+.env

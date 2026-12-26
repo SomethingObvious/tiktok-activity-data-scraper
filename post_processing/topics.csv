@@ -18,7 +18,7 @@ tag,topic,detail
 1,FILLER,
 10,FILLER,
 100,FILLER,
-1000,Motorcycles,BMW S 1000 RR
+1000,FILLER,
 100000k,FILLER,
 10000k,FILLER,
 1000cc,Motorcycles,
@@ -51,7 +51,7 @@ tag,topic,detail
 10speed,Cars,
 11,FILLER,
 111,Manifestation,
-1111,R&B,Chris Brown
+1111,FILLER,
 1111album,R&B,Chris Brown
 1111tour,R&B,Chris Brown
 112263,FILLER,
@@ -61,7 +61,7 @@ tag,topic,detail
 11thgencivic,Cars,Honda Civic
 12,FILLER,
 120fps,Video Editing,
-12345678,Languages,
+12345678,FILLER,
 123kidz,Cartoons,
 12angrymen,Movies,12 Angry Men
 12hourshift,Nursing,
@@ -146,13 +146,13 @@ tag,topic,detail
 1millinfollows,FILLER,
 1million,FILLER,
 1millionaudition,FILLER,
-1millionfollowers,Dogs,
+1millionfollowers,FILLER,
 1millionviews,FILLER,
 1min,FILLER,
 1mviews,FILLER,
 1of1,Cars,
 1on1,Basketball,
-1st,Cricket,
+1st,FILLER,
 1stamendment,Law,
 1stbirthday,Birthdays,
 1stgen,Trucks,
@@ -239,6 +239,8 @@ tag,topic,detail
 2025wedding,Weddings,
 2026,FILLER,
 2026bride,Weddings,
+2027,FILLER,
+2028,FILLER,
 207,Maine,
 209,California,Stockton
 209📍,California,
@@ -260,7 +262,7 @@ tag,topic,detail
 23,FILLER,
 24,FILLER,
 240sx,JDM and Tuner Cars,Nissan 240SX
-24hours,Nepal,
+24hours,FILLER,
 24hours_,FILLER,
 24k,Jewelry,
 24kgold,Jewelry,
@@ -407,6 +409,7 @@ tag,topic,detail
 4,FILLER,
 40,FILLER,
 400m,Track and Field,400 metres
+401k,Money and Personal Finance,401(k)
 405,Oklahoma City,
 406,Montana,
 408,San Francisco Bay Area,
@@ -538,7 +541,7 @@ tag,topic,detail
 65daysofstatic,Rock,65daysofstatic
 661,California,
 666,Horror,
-67,Trucks,
+67,FILLER,
 67cumminsdiesel,Trucks,Cummins
 67powerstroke,Trucks,Power Stroke engine
 69kay420,FILLER,
@@ -695,13 +698,6 @@ tag,topic,detail
 9to5life,Corporate Life,
 9to5problems,Corporate Life,
 ?,FILLER,
-?gachaculbe💜,Video Games,Gacha Club
-?gachafypシ?,Video Games,
-?gachalike❤️❤️🌹🌹🌹💖💖монтировала,Video Games,Gacha Club
-?gachallife💜même,Animation,
-?gachallife💜même🌚,Video Games,
-?gachatiktoker🧚‍sur,Video Games,Gacha Club
-?gachtrend♡?,Video Games,
 a,FILLER,
 a10,Aviation,A-10 Thunderbolt II
 a2000,Baseball,
@@ -931,7 +927,6 @@ actitudpositiva,Self Improvement,
 active,FILLER,
 activeduty,Military,
 actives,Skincare,
-actives?,Skincare,
 activewear,Fashion,
 activism,Protests and Activism,
 activismtok,Protests and Activism,
@@ -1056,6 +1051,7 @@ adnanrazamir,People and Personal Accounts,
 adndeleona,People and Personal Accounts,
 ado,Music,Ado (singer)
 adobe,Graphic Design and Branding,
+adolescence,TV Shows,Adolescence (TV series)
 adolescente,Parenting,
 adolescentes,Comedy,
 adopt,Animal Rescue,
@@ -1147,7 +1143,7 @@ aeriereal,Fashion,Aerie
 aeropuerto,Travel,
 aerosmith,Rock,Aerosmith
 aerospace,Space,
-aespa,K-Pop,Aespa
+aespa,K-Pop,aespa
 aespa_official,K-Pop,aespa
 aestethic,Fashion,
 aesthetic,FILLER,
@@ -1165,7 +1161,7 @@ aestheticvideos,FILLER,
 aether,Genshin Impact,Aether (Genshin Impact)
 aew,Wrestling,All Elite Wrestling
 aewdynamite,Wrestling,All Elite Wrestling
-af,Military,
+af,FILLER,
 af1,Sneakers,Air Force 1
 afc,American Football,American Football Conference
 afcnorth,American Football,AFC North
@@ -1238,7 +1234,7 @@ africanwonders,Travel,
 afrikaans,Languages,Afrikaans
 afrique,Africa,
 afro,Hair,
-afrobeat,Music,Afrobeat
+afrobeat,Music,Afrobeats
 afrobeats,Music,Afrobeats
 afrodance,Dance,
 afrohair,Hair,
@@ -1291,6 +1287,7 @@ agent00,Game Streaming,
 agentedebienesraices,Real Estate,
 agentedisney,Theme Parks,
 agenteinmobiliario,Real Estate,
+agenticai,Artificial Intelligence,AI agent
 agentmike,People and Personal Accounts,
 ageofempires,Video Games,Age of Empires
 ageofempiresiv,Video Games,Age of Empires IV
@@ -1336,6 +1333,7 @@ ahsoka,Star Wars,Ahsoka Tano
 ahsokatano,Star Wars,Ahsoka Tano
 ahtdtour,R&B,The Weeknd
 ai,Artificial Intelligence,
+aiagents,Artificial Intelligence,AI agent
 aialgorithmstoktairoboticstok,Artificial Intelligence,
 aianimation,Artificial Intelligence,
 aiart,Artificial Intelligence,
@@ -1353,6 +1351,7 @@ aicreations,Artificial Intelligence,
 aidan,People and Personal Accounts,
 aiden,People and Personal Accounts,
 aifilter,Artificial Intelligence,
+aigc,Artificial Intelligence,Generative artificial intelligence
 aigenerated,Artificial Intelligence,
 aiimages,Artificial Intelligence,
 aikido,Martial Arts,Aikido
@@ -1416,6 +1415,7 @@ airtrafficcontrol,Aviation,
 aishwaryarai,Movies,Aishwarya Rai
 aisleau,Travel,
 aislilfi,Self Defense and Safety,
+aislop,Artificial Intelligence,
 aisong,Artificial Intelligence,
 ait,Military,
 aita,Reddit Stories,Am I the Asshole?
@@ -1707,7 +1707,7 @@ allsafehandsondeck,Charity and Nonprofits,
 allsignsincluded♒♓♈♉♊♋♌♍♎♏♐♑,Astrology and Zodiac,
 allstar,Cheerleading,
 allstarcheer,Cheerleading,All-Star cheerleading
-allstarcheerleading,Cheerleading,All-star cheerleading
+allstarcheerleading,Cheerleading,All-Star cheerleading
 allstargame,Sports (General),
 allstars,Reality TV,
 allstatearena,Concerts and Festivals,Allstate Arena
@@ -1814,7 +1814,7 @@ alyx,Video Games,Half-Life: Alyx
 alzheimer,Chronic Illness,
 alzheimers,Medicine,Alzheimer's disease
 alzheimersawareness,Medicine,
-am,Immigration,
+am,FILLER,
 ama,People and Personal Accounts,
 amaadiossobretodaslascosas,Christianity,
 amaan_mama5,People and Personal Accounts,
@@ -2144,10 +2144,10 @@ anesthesia,Medicine,
 anesthesiologist,Medicine,
 anfeezemyaccont😭😭😭💔💔💔,FILLER,
 angel,Christianity,
-angela,Regional Mexican Music,Angela Aguilar
-angelaaguilar,Regional Mexican Music,Angela Aguilar
+angela,Regional Mexican Music,Ángela Aguilar
+angelaaguilar,Regional Mexican Music,Ángela Aguilar
 angelaaguilar_,Regional Mexican Music,Ángela Aguilar
-angelaaguilarfans,Regional Mexican Music,Angela Aguilar
+angelaaguilarfans,Regional Mexican Music,Ángela Aguilar
 angelajones,People and Personal Accounts,
 angelalime,People and Personal Accounts,
 angelamerkel,World Affairs,Angela Merkel
@@ -2360,6 +2360,7 @@ anthonyedwards,Basketball,Anthony Edwards
 anthonyramos,Theatre and Musicals,Anthony Ramos
 anthonyrizzo,Baseball,Anthony Rizzo
 anthro,Furries and Fursuits,Anthropomorphism
+anthropic,Artificial Intelligence,Anthropic
 anthropologie,Fashion,Anthropologie
 antiaging,Skincare,
 antiagingskincare,Skincare,
@@ -2594,6 +2595,7 @@ architecturelovers,Architecture and Buildings,
 architecturestudent,Architecture and Buildings,
 archive,Fashion,
 archivefashion,Fashion,
+arcraiders,Video Games,ARC Raiders
 arctic,Nature and Scenery,
 arcticmonkeys,Rock,Arctic Monkeys
 arcylic,Art,
@@ -3026,19 +3028,19 @@ astuce,FILLER,
 asu,College Life,Arizona State University
 asvab,Military,Armed Services Vocational Aptitude Battery
 asylum,Immigration,
-at,Skating,
+at,FILLER,
 at4,Trucks,
 atarashiigakko,Music,Atarashii Gakko!
 atardecer,Nature and Scenery,
 atc,Aviation,
 ate,K-Pop,
-ateez,K-Pop,Ateez
-ateez_official_,K-Pop,Ateez
+ateez,K-Pop,ATEEZ
+ateez_official_,K-Pop,ATEEZ
 ateezatiny,K-Pop,ATEEZ
-ateezconcert,K-Pop,Ateez
+ateezconcert,K-Pop,ATEEZ
 ateezedit,K-Pop,ATEEZ
-ateezfyp,K-Pop,Ateez
-ateeztour,K-Pop,Ateez
+ateezfyp,K-Pop,ATEEZ
+ateeztour,K-Pop,ATEEZ
 ategrigriusa,People and Personal Accounts,
 atelierryza2,Video Games,Atelier Ryza 2: Lost Legends & the Secret Fairy
 atencion,News,
@@ -3065,7 +3067,7 @@ athletictraining,Fitness,
 athome,FILLER,
 athomeworkout,Fitness,
 ati,Trucks,
-atiny,K-Pop,Ateez
+atiny,K-Pop,ATEEZ
 atittude,Music,
 atkinson,People and Personal Accounts,
 atl,Atlanta,
@@ -3185,7 +3187,7 @@ atxfood,Restaurants and Food Reviews,
 atxfoodie,Restaurants and Food Reviews,
 atxhairstylist,Hair,
 atxlife,Austin,
-au,Crafts,
+au,FILLER,
 aubrey,People and Personal Accounts,
 aubreyandersonemmons,TV Shows,Aubrey Anderson-Emmons
 aubreyplaza,Movies,Aubrey Plaza
@@ -3245,6 +3247,7 @@ aupairlife,Careers and Jobs,
 aupairusa,Travel,
 aura,FILLER,
 auranails,Nails,
+aurapoints,Memes and Internet Slang,
 aurora,Nature and Scenery,Aurora
 aurorabarber,Barbers and Haircuts,
 auroraborealis,Nature and Scenery,Aurora
@@ -3472,7 +3475,7 @@ azvenue,Quinceaneras,
 azzi,Basketball,Azzi Fudd
 azzifudd,Basketball,Azzi Fudd
 añonuevo,FILLER,
-b,Music,
+b,FILLER,
 b1,Aviation,
 b58,Cars,BMW B58
 b99,TV Shows,Brooklyn Nine-Nine
@@ -3855,6 +3858,7 @@ balance,FILLER,
 balancedlifestyle,Self Care,
 balancedtraining,Dogs,
 balandin,Travel,
+balatro,Video Games,Balatro
 balayage,Hair,
 balayagehair,Hair,Balayage
 balayagehighlights,Hair,Balayage
@@ -3865,8 +3869,8 @@ balazsorban,World Affairs,Balázs Orbán
 balboapark,San Diego,
 balcarce,Argentina,
 bald,Hair,
-baldeagle,Birds,Bald eagle
-baldeagles,Birds,Bald eagle
+baldeagle,Birds,Bald Eagle
+baldeagles,Birds,Bald Eagle
 baldfade,Barbers and Haircuts,
 baldhead,Barbers and Haircuts,
 balding,Hair,
@@ -4482,6 +4486,7 @@ bedroomdesign,Home Decor,
 bedroomideas,Home Decor,
 bedroominspo,Home Decor,
 bedroommakeover,Home Decor,
+bedrotting,Memes and Internet Slang,
 bedsidenurse,Nursing,
 bedstuy,New York City,Bedford-Stuyvesant
 bedtime,Self Care,
@@ -4548,7 +4553,7 @@ bela,Cosplay,
 belair,Classic Cars,Chevrolet Bel Air
 belgianmalinois,Dogs,Belgian Malinois
 belgianmalinoisoftiktok,Dogs,Belgian Malinois
-belgium,Europe,Belgium
+belgium,Belgium,
 belico,Regional Mexican Music,
 belicones😈📿☘️,Regional Mexican Music,
 belieber,Pop Music,Justin Bieber
@@ -4863,7 +4868,7 @@ bibra,Germany,
 bicep,Fitness,
 biceps,Bodybuilding,
 bicepsworkout,Fitness,
-bichon,Dogs,Bichon Frise
+bichon,Dogs,Bichon Frisé
 bichonfrise,Dogs,Bichon Frisé
 bichota,Latin Music,Karol G
 bichotaseason,Reggaeton,
@@ -5278,6 +5283,7 @@ blackmom,Parenting,
 blackmoms,Parenting,
 blackmomsoftiktok,Parenting,
 blackmusic,Music,
+blackmythwukong,Video Games,Black Myth: Wukong
 blacknails,Nails,
 blacknailtech,Nails,
 blacknurse,Nursing,
@@ -5295,11 +5301,11 @@ blackownedsmallbusiness,Small Business,
 blackpanther,Marvel,Black Panther (film)
 blackpeople,Black Culture,
 blackpeoplebelike,Black Culture,
-blackpink,K-Pop,BlackPink
-blackpinkcoachella,K-Pop,Blackpink
+blackpink,K-Pop,BLACKPINK
+blackpinkcoachella,K-Pop,BLACKPINK
 blackpinkconcert,K-Pop,BLACKPINK
-blackpinkinyourarea,K-Pop,Blackpink
-blackpinkofficial,K-Pop,Blackpink
+blackpinkinyourarea,K-Pop,BLACKPINK
+blackpinkofficial,K-Pop,BLACKPINK
 blackpug,Dogs,Pug
 blackqueen,Black Culture,
 blacksabbath,Metal,Black Sabbath
@@ -5397,7 +5403,7 @@ blindtok,Disability and Accessibility,Blindness
 bling,Nails,
 blingbling,Jewelry,
 blingnails,Nails,
-blink,K-Pop,Blackpink
+blink,K-Pop,BLACKPINK
 blink182,Punk and Emo,Blink-182
 bliss,FILLER,
 blitz,Cartoons,Blitzo
@@ -5484,7 +5490,7 @@ blt,Cooking,
 blue,FILLER,
 blueangels,Aviation,Blue Angels
 blueberries,Fruits and Vegetables,
-blueberry,Trucks,
+blueberry,Cooking,Blueberry
 bluebird,Birds,
 bluecollar,Blue Collar Trades,
 bluecollarbabe,Blue Collar Trades,
@@ -5525,7 +5531,8 @@ bluemerle,Dogs,
 bluenails,Nails,
 blueneck,People and Personal Accounts,
 blueorigin,Space,Blue Origin
-blueprint,Cars,
+blueprince,Video Games,Blue Prince
+blueprint,Architecture and Buildings,
 blueraspberry,ASMR,
 bluerestock,Cleaning,
 blueridgemountains,Nature and Scenery,Blue Ridge Mountains
@@ -5631,7 +5638,7 @@ bobbyrood,People and Personal Accounts,
 bobcat,Construction,Bobcat Company
 bobcut,Hair,Bob cut
 bobdylan,Music,Bob Dylan
-bobhair,Hair,Bob (haircut)
+bobhair,Hair,Bob haircut
 bobhaircut,Hair,Bob cut
 bobhairstyle,Hair,Bob cut
 bobmarley,Music,Bob Marley
@@ -6037,6 +6044,7 @@ boygroup,K-Pop,
 boyko,People and Personal Accounts,
 boyleheights,Los Angeles,Boyle Heights
 boymama,Parenting,
+boymath,Memes and Internet Slang,
 boymom,Parenting,
 boymomlife,Parenting,
 boymomsoftiktok,Parenting,
@@ -6692,6 +6700,7 @@ buldak,Asian Food,Buldak
 buldakcarbonara,Asian Food,Buldak
 buldaknoodles,Asian Food,
 buldakramen,Asian Food,Buldak Ramen
+bulgaria,Bulgaria,
 bulgogi,Asian Food,Bulgogi
 bulk,Small Business,
 bulking,Bodybuilding,
@@ -6788,7 +6797,7 @@ burritos,Mexican Food,Burrito
 burrow,American Football,Joe Burrow
 burslem,England,
 burstfade,Barbers and Haircuts,
-bus,Careers and Jobs,
+bus,Trains and Public Transit,
 busch,Cocktails and Drinks,Busch Beer
 buschgardens,Theme Parks,Busch Gardens Tampa Bay
 buschgardenstampabay,Theme Parks,Busch Gardens Tampa Bay
@@ -6888,7 +6897,7 @@ byler,TV Shows,Stranger Things
 bypass,Weight Loss,
 byrne,Music,David Byrne
 byu,College Life,Brigham Young University
-c,Music,
+c,FILLER,
 c00lkidd,People and Personal Accounts,
 c10,Trucks,
 c10nation,Trucks,Chevrolet C/K
@@ -7684,11 +7693,11 @@ cascadia,Trucks,Freightliner Cascadia
 case,True Crime,
 caseih,Farm Life,Case IH
 caseiphone,Technology,iPhone
-caseoh,Influencers and YouTubers,Caseoh
+caseoh,Influencers and YouTubers,CaseOh
 caseohclips,Influencers and YouTubers,CaseOh
-caseohfunnyclips,Influencers and YouTubers,Caseoh
+caseohfunnyclips,Influencers and YouTubers,CaseOh
 caseohfunnymoments,Game Streaming,CaseOh
-caseohgames,Influencers and YouTubers,Caseoh
+caseohgames,Influencers and YouTubers,CaseOh
 casero,Herbalism and Natural Remedies,
 casey,People and Personal Accounts,
 caseyfrey,People and Personal Accounts,
@@ -8093,7 +8102,7 @@ channelletter,Crafts,
 channingtatum,Celebrities,Channing Tatum
 chant,Gospel,
 chantilly,Desserts and Sweets,
-chaos,Cleaning,
+chaos,FILLER,
 chaotic,Comedy,
 chapaev,Russia,
 chapel,Weddings,
@@ -8190,7 +8199,7 @@ chaseman,Family,
 chasestokes,TV Shows,Chase Stokes
 chaseyourdreams,FILLER,
 chasingwaterfalls,Nature and Scenery,
-chat,Cats,
+chat,FILLER,
 chateauroux,France,
 chatgpt,Artificial Intelligence,ChatGPT
 chatnoir,Cartoons,Chat Noir
@@ -9018,6 +9027,7 @@ clairefreeman,People and Personal Accounts,
 clairekgroves,People and Personal Accounts,
 clairemorris,People and Personal Accounts,
 clairo,Pop Music,Clairo
+clairobscur,Video Games,Clair Obscur: Expedition 33
 clancy,Rock,Twenty One Pilots
 clancytour,Rock,Twenty One Pilots
 clancyworldtour,Rock,Twenty One Pilots
@@ -9099,6 +9109,9 @@ classroommanagement,Teaching,
 classroomsetup,Teaching,
 classy,FILLER,
 classystyle,Fashion,
+claude,Artificial Intelligence,Claude (language model)
+claudeai,Artificial Intelligence,Claude (language model)
+claudecode,Artificial Intelligence,Claude (language model)
 claudeldanceinstructor,People and Personal Accounts,
 claudettecolbert,Movies,Claudette Colbert
 claudia,People and Personal Accounts,
@@ -9396,7 +9409,8 @@ coda,Deaf and Hard of Hearing,
 codclips,Call of Duty,
 codcosplay,Cosplay,
 codcosplayer,Cosplay,
-code,Blue Collar Trades,
+code,Coding and Software,
+codebase,Coding and Software,
 codedit,Call of Duty,
 codells,Family,
 codeorange,Halloween,
@@ -10102,6 +10116,7 @@ copart,Cars,Copart
 copcam,Police,
 copia,FILLER,
 copicmarkers,Drawing,Copic
+copilot,Artificial Intelligence,Microsoft Copilot
 copper,Hair,
 copperhair,Hair,
 cops,Police,
@@ -10288,6 +10303,7 @@ costumes,Halloween,
 costura,Sewing,
 cosyvibes,FILLER,
 cota,Formula 1,Circuit of the Americas
+cotedivoire,Ivory Coast,
 cotedivoire🇨🇮,Ivory Coast,
 cottage,Home Decor,
 cottagebakery,Baking,
@@ -10711,6 +10727,7 @@ crkingdom,Video Games,Cookie Run: Kingdom
 crkleaks,Video Games,Cookie Run: Kingdom
 crkupdate,Video Games,Cookie Run: Kingdom
 crna,Nursing,
+croatia,Croatia,
 crob,Video Games,
 crochet,Crochet and Knitting,
 crochetaddiction,Crochet and Knitting,
@@ -10949,7 +10966,7 @@ cupcake,Desserts and Sweets,Cupcake
 cupcakedecorating,Baking,
 cupcakegemini,People and Personal Accounts,
 cupcakes,Desserts and Sweets,Cupcake
-cupcakke,Hip Hop,CupcAKKE
+cupcakke,Hip Hop,CupcakKe
 cupcakkeremix,Hip Hop,CupcakKe
 cupcut,FILLER,
 cuphead,Video Games,Cuphead
@@ -10960,7 +10977,7 @@ cupwimbledon,Tennis,Wimbledon Championships
 curatedcollection,Thrifting and Vintage,
 curbappeal,Real Estate,
 curbyourenthusiasm,TV Shows,Curb Your Enthusiasm
-cure,Nature and Scenery,
+cure,FILLER,
 curina1,People and Personal Accounts,
 curiosidades,Trivia and Facts,
 curiosidadescientificas,Science,
@@ -11004,6 +11021,8 @@ curry,Basketball,Stephen Curry
 cursed,FILLER,
 cursodeingles,Languages,
 cursoinglesonline,Languages,
+cursor,Coding and Software,Cursor (code editor)
+cursorai,Coding and Software,Cursor (code editor)
 cursosonline,Baking,
 curtainbangs,Hair,Bangs
 curtains,Home Decor,
@@ -11168,10 +11187,11 @@ cypher,Hip Hop,
 cypress,Texas,"Cypress, Texas"
 cypressbarber,Barbers and Haircuts,
 cypresstx,Texas,"Cypress, Texas"
+cyprus,Cyprus,
 czech,Czech Republic,
 czfangroup,Self Improvement,
 cósmicotarot,Tarot,
-d,Music,
+d,FILLER,
 d1,College Sports,
 d16,JDM and Tuner Cars,
 d1athlete,College Sports,
@@ -11570,7 +11590,7 @@ dashcamlessons,Accidents and Dashcam Videos,
 dashcamusa,Accidents and Dashcam Videos,
 dashcamvideos,Accidents and Dashcam Videos,
 dasominnewyork,New York City,
-data,Music,
+data,Technology,
 dataanalyst,Careers and Jobs,
 dataanalytics,Careers and Jobs,
 dataisbeautiful,Science,
@@ -11770,6 +11790,7 @@ deadbeatdad,Parenting,
 deadbydaylight,Video Games,Dead by Daylight
 deadcells,Video Games,Dead Cells
 deadlift,Fitness,
+deadlock,Video Games,Deadlock (video game)
 deadmall,Urban Exploration and Abandoned Places,
 deadmau5,Electronic Music,Deadmau5
 deadpool,Marvel,Deadpool
@@ -11810,9 +11831,9 @@ deartiktokteamdontunderviewmyvideos,FILLER,
 death,Grief,
 deathbecomesher,Theatre and Musicals,Death Becomes Her
 deathcore,Metal,Deathcore
-deatheater,Harry Potter,Death Eater
+deatheater,Harry Potter,Death Eaters
 deatheaters,Harry Potter,Death Eaters
-deatheatertiktok,Harry Potter,Death Eater
+deatheatertiktok,Harry Potter,Death Eaters
 deathmetal,Metal,Death metal
 deathnote,Anime,Death Note
 deathrowrecords,Hip Hop,Death Row Records
@@ -11893,6 +11914,8 @@ deeplines,Quotes and Inspiration,
 deepquotes,Quotes and Inspiration,
 deepsea,Oceans and Marine Life,
 deepseafishing,Fishing,
+deepseek,Artificial Intelligence,DeepSeek
+deepseekr1,Artificial Intelligence,DeepSeek
 deepthoughts,Quotes and Inspiration,
 deepvoice,Singing,
 deepwave,Wigs and Extensions,
@@ -12905,7 +12928,7 @@ dndmeme,Tabletop and Card Games,Dungeons & Dragons
 dndoc,Tabletop and Card Games,Dungeons & Dragons
 dndtiktok,Tabletop and Card Games,Dungeons & Dragons
 dnf,Books,
-do,Medicine,
+do,FILLER,
 doa,Hip Hop,
 doac,Podcasts and Radio,The Diary of a CEO
 doberman,Dogs,Dobermann
@@ -12918,6 +12941,7 @@ doblep,Regional Mexican Music,Peso Pluma
 dobre,Reddit Stories,
 dobrik,Influencers and YouTubers,David Dobrik
 doc,Medicine,
+docker,Coding and Software,Docker (software)
 docmartens,Fashion,Dr. Martens
 doctor,Medicine,
 doctorate,Graduation,
@@ -13233,7 +13257,7 @@ doublebass,Music,Double bass
 doublecleansing,Skincare,
 doublelife,Relationships,
 doubleo,Cheerleading,
-doublep,Regional Mexican Music,Titodoublep
+doublep,Regional Mexican Music,Tito Double P
 doubles,Trinidad and Tobago,Doubles (food)
 doubletab,Military,
 doubletap,Content Creation,
@@ -13256,7 +13280,7 @@ dove,Self Care,
 dovecameron,Disney,Dove Cameron
 dow,People and Personal Accounts,
 dowhatyoulove,Autism,
-down,Line Dancing,
+down,FILLER,
 down4sound,Car Audio,
 downbad,Taylor Swift,Down Bad
 downey,California,"Downey, California"
@@ -13507,7 +13531,7 @@ drones,Drones and RC Hobbies,
 droneshot,Drones and RC Hobbies,
 droneshow,Drones and RC Hobbies,
 dronevideo,Drones and RC Hobbies,
-drop,Theme Parks,
+drop,FILLER,
 dropfade,Barbers and Haircuts,
 dropped,Trucks,
 droppedchevy,Trucks,
@@ -13586,7 +13610,7 @@ duallytrucks,Trucks,
 dub,Cars,
 dubai,United Arab Emirates,
 dubaichocolate,Desserts and Sweets,
-dubaichocolatebar,Desserts and Sweets,
+dubaichocolatebar,Desserts and Sweets,Dubai chocolate
 dubaichocolatecoveredstrawberries,Desserts and Sweets,Dubai chocolate
 dubaichocolatestrawberries,Desserts and Sweets,Dubai chocolate
 dubaistrawberrychocolatecup,Desserts and Sweets,Dubai chocolate
@@ -13781,8 +13805,8 @@ eagle,Birds,Bald Eagle
 eagles,American Football,Philadelphia Eagles
 eaglesfootball,American Football,Philadelphia Eagles
 eaglesnation,American Football,Philadelphia Eagles
-eagletok,Birds,Bald eagle
-eaglets,Birds,Bald eagle
+eagletok,Birds,Bald Eagle
+eaglets,Birds,Bald Eagle
 ear,ASMR,
 earbuds,Technology,
 earcleaning,ASMR,
@@ -14096,7 +14120,7 @@ egyptian,Egypt,
 egyptian_tik_tok,Egypt,
 ehlersdanlos,Chronic Illness,Ehlers-Danlos syndromes
 ehlersdanlossyndrome,Chronic Illness,
-ehlersdanlostok,Chronic Illness,Ehlers–Danlos syndromes
+ehlersdanlostok,Chronic Illness,Ehlers-Danlos syndromes
 eid,Islam,Eid al-Fitr
 eid2025,Islam,
 eidmubarak,Islam,
@@ -14200,6 +14224,7 @@ elevationchurch,Christianity,Elevation Church
 elevationworship,Christianity,Elevation Worship
 elevator,Blue Collar Trades,
 eleven,TV Shows,Eleven (Stranger Things)
+elevenlabs,Artificial Intelligence,ElevenLabs
 elf,Makeup,E.l.f. Cosmetics
 elfashir,Sudan,
 elfcosmetics,Makeup,E.l.f. Cosmetics
@@ -14527,7 +14552,7 @@ engaging,Careers and Jobs,
 engagingbesties,Women,
 engagment,Engagements and Proposals,
 engaño,Relationships,
-engene,K-Pop,Enhypen
+engene,K-Pop,ENHYPEN
 engine,Auto Mechanics,
 enginebay,Car Detailing,
 enginebuild,Auto Mechanics,
@@ -14585,10 +14610,10 @@ englishvocabulary,Languages,
 englot,People and Personal Accounts,
 engraved,Crafts,
 engraving,Cars,
-enha,K-Pop,Enhypen
-enhypen,K-Pop,Enhypen
-enhypen_belift,K-Pop,Enhypen
-enhypenconcert,K-Pop,Enhypen
+enha,K-Pop,ENHYPEN
+enhypen,K-Pop,ENHYPEN
+enhypen_belift,K-Pop,ENHYPEN
+enhypenconcert,K-Pop,ENHYPEN
 enhypenedit,K-Pop,ENHYPEN
 enhypenfateworldtour,K-Pop,ENHYPEN
 enigmas,Trivia and Facts,
@@ -14655,9 +14680,9 @@ epa,Sustainability and Environment,
 epachamogringo,Venezuela,
 epavre,People and Personal Accounts,
 epcot,Theme Parks,EPCOT
-epcotball,Theme Parks,Epcot
-epcotfood,Theme Parks,Epcot
-epic,Theme Parks,Epic Universe
+epcotball,Theme Parks,EPCOT
+epcotfood,Theme Parks,EPCOT
+epic,FILLER,
 epiccons,TV Shows,The Vampire Diaries
 epicfail,Comedy,
 epicgamercentral,Video Games,
@@ -14742,6 +14767,7 @@ eritreansincanda,Eritrea,
 eritreantiktok,Eritrea,
 eritreantiktok🇪🇷🇪🇷habesha,Eritrea,
 erkunden,Travel,
+erlinghaaland,Football (Soccer),Erling Haaland
 erm,Memes and Internet Slang,
 ernasolberg,World Affairs,Erna Solberg
 ernurse,Nursing,
@@ -14832,6 +14858,7 @@ estilo,Fashion,
 estilocheffcito,Cooking,
 estilodevida,Self Care,
 estilopinafamilia⚜️,Family,
+estonia,Estonia,
 estoyastamimadre,Makeup,
 estreno,Music,
 estres,Mental Health,
@@ -14853,6 +14880,8 @@ eternalsugar,Video Games,Cookie Run: Kingdom
 eternalsugarcookie,Video Games,Eternal Sugar Cookie
 eternalsunshine,Pop Music,Eternal Sunshine
 eternity,Spirituality,
+etf,Investing,Exchange-traded fund
+etfs,Investing,Exchange-traded fund
 eth,Cryptocurrency,Ethereum
 ethan,People and Personal Accounts,
 ethanbarberco,People and Personal Accounts,
@@ -15070,6 +15099,7 @@ expectationvreality,Comedy,
 expecting,Pregnancy,
 expectingmom,Pregnancy,
 expedition,Travel,
+expedition33,Video Games,Clair Obscur: Expedition 33
 expensive,FILLER,
 experience,FILLER,
 experienceshare,Storytime,
@@ -15104,7 +15134,7 @@ exploregeorgia,Georgia (US),
 explorehouston,Houston,
 explorela,Los Angeles,
 exploremn,Minnesota,
-exploremore,Nature and Scenery,
+exploremore,FILLER,
 explorenature,Nature and Scenery,
 explorenc,North Carolina,
 explorenewyorkcity,New York City,
@@ -15634,8 +15664,8 @@ fatcat,Cats,
 fate,Anime,
 fate420,People and Personal Accounts,
 fateplus,K-Pop,
-fateplus_in_us,K-Pop,Enhypen
-fatetour,K-Pop,Enhypen
+fateplus_in_us,K-Pop,ENHYPEN
+fatetour,K-Pop,ENHYPEN
 fatetourenhypen,K-Pop,
 fateworldtour,K-Pop,ENHYPEN
 father,Parenting,
@@ -15685,6 +15715,7 @@ fbody,Muscle Cars,
 fbreels,Comedy,
 fc24,Video Games,EA Sports FC 24
 fc25,Video Games,EA Sports FC 25
+fc26,Video Games,EA Sports FC 26
 fcancer,Cancer,
 fcbarcelona,Football (Soccer),FC Barcelona
 fcmobile,Video Games,EA Sports FC Mobile
@@ -15738,7 +15769,7 @@ feelings,FILLER,
 feelingsforyou,Relationships,
 feels,FILLER,
 feendios,Christianity,
-feet,Nails,
+feet,FILLER,
 feid,Reggaeton,Feid
 feidconcert,Reggaeton,Feid
 feidmireligion,Reggaeton,Feid
@@ -15810,7 +15841,7 @@ fentyskin,Skincare,Fenty Skin
 fenway,Baseball,Fenway Park
 fenwaypark,Baseball,Fenway Park
 fep,Barbers and Haircuts,
-fepシ,Hair,
+fepシ,FILLER,
 feral,Cats,
 feralcat,Cats,Feral cat
 fergalicious,Cooking,
@@ -15999,7 +16030,7 @@ finds,Amazon Finds,
 findus,Restaurants and Food Reviews,
 findyourgrace,People and Personal Accounts,
 findyourjoy,Teaching,
-fine,Tattoos,
+fine,FILLER,
 fineart,Art,
 finedining,Restaurants and Food Reviews,
 finehair,Hair,
@@ -16019,6 +16050,7 @@ fingerwaves,Hair,
 finish,FILLER,
 finisher,Construction,
 finishthelyrics,Music,
+finland,Finland,
 finn,Cartoons,Finn the Human
 finneas,Pop Music,Finneas O'Connell
 finneasoconnell,Pop Music,Finneas O'Connell
@@ -16884,7 +16916,7 @@ foundfootage,Horror,
 foundheaven,Pop Music,Conan Gray
 foundheavenontour,Concerts and Festivals,Conan Gray
 founditonamazon,Amazon Finds,
-fountain,Boating and Sailing,
+fountain,FILLER,
 four,Animation,Battle for Dream Island
 fourbfb,Animation,Battle for Dream Island
 fourseasons,San Francisco Bay Area,
@@ -16927,7 +16959,7 @@ fpy_tiktok_viral,FILLER,
 fpypage,FILLER,
 fpyシ,FILLER,
 fpyツ,FILLER,
-fr,ASMR,
+fr,FILLER,
 fracassi,People and Personal Accounts,
 fraces,Quotes and Inspiration,
 fracesdelavida,Christianity,
@@ -17002,7 +17034,7 @@ freakout,Horror,
 freaky,Comedy,
 freckles,Beauty (General),
 fred,Cartoons,Fred Jones
-fredagain,Electronic Music,Fred again..
+fredagain,Electronic Music,Fred Again
 fredastaire,Dance,Fred Astaire
 freddie,Rock,Freddie Mercury
 freddiefreeman,Baseball,Freddie Freeman
@@ -17192,7 +17224,7 @@ friendsreunion,Friendship,
 friendsreunited,TV Shows,Friends
 friendstolovers,Relationships,
 friendstvshow,TV Shows,Friends
-frieren,Anime,Frieren: Beyond Journey's End
+frieren,Anime,Frieren
 frierenbeyondjourneysend,Anime,Frieren: Beyond Journey's End
 fries,Cooking,French fries
 friesian,Horses,Friesian horse
@@ -17663,7 +17695,7 @@ fördig,FILLER,
 fútbol,Football (Soccer),
 fürdich,FILLER,
 fürdichpage,FILLER,
-g,Music,
+g,FILLER,
 g10y,People and Personal Accounts,
 g20,Cars,BMW 3 Series
 g35,Cars,Infiniti G35
@@ -17686,6 +17718,7 @@ gabbypetito,True Crime,Gabby Petito
 gabe,People and Personal Accounts,
 gabitoballesteros,Regional Mexican Music,Gabito Ballesteros
 gablebette,Movies,
+gabon,Gabon,
 gabriela,People and Personal Accounts,
 gabriella,People and Personal Accounts,
 gabrielsamra,People and Personal Accounts,
@@ -17987,11 +18020,12 @@ gelxnailtech,Nails,
 gelxtutorial,Nails,
 gem,"Rocks, Minerals and Treasure Hunting",
 gemelos,Siblings,
-gemini,Astrology and Zodiac,Gemini
-geminimanchallenge,Astrology and Zodiac,Gemini
+gemini,Astrology and Zodiac,Gemini (astrology)
+geminiai,Artificial Intelligence,Gemini (chatbot)
+geminimanchallenge,Astrology and Zodiac,Gemini (astrology)
 geminimoon,Astrology and Zodiac,
-geminirising,Astrology and Zodiac,Gemini
-geminisbelike,Astrology and Zodiac,Gemini
+geminirising,Astrology and Zodiac,Gemini (astrology)
+geminisbelike,Astrology and Zodiac,Gemini (astrology)
 geminiseason,Astrology and Zodiac,
 geminizodiac,Astrology and Zodiac,Gemini (astrology)
 gemini♊️,Astrology and Zodiac,Gemini (astrology)
@@ -18001,6 +18035,7 @@ gemmachan,Movies,Gemma Chan
 gemmingen,Germany,
 gems,"Rocks, Minerals and Treasure Hunting",
 gemstone,Jewelry,
+genai,Artificial Intelligence,Generative artificial intelligence
 genalpha,Gen Z and Gen Alpha,
 gender,LGBTQ,
 genderaffirming,LGBTQ,
@@ -18025,6 +18060,7 @@ generationaltrauma,Mental Health,
 generationalwealth,Money and Personal Finance,
 generations,Gen X,
 generationx,Gen X,
+generativeai,Artificial Intelligence,Generative artificial intelligence
 generator,DIY,
 genesimmons,Rock,Gene Simmons
 genesis,Cars,
@@ -18298,7 +18334,7 @@ girlapartment,Apartments and Renting,
 girlbestfriend,Friendship,
 girlblog,Women,
 girlblogger,Women,
-girlboss,Immigration,
+girlboss,Memes and Internet Slang,
 girlcat,Cats,
 girldad,Parenting,
 girldinner,Cooking,
@@ -18376,6 +18412,7 @@ girvan,Scotland,
 gisele,Modeling,Gisele Bündchen
 giselle,K-Pop,Giselle (singer)
 gisou,Beauty (General),Gisou
+githubcopilot,Coding and Software,GitHub Copilot
 giuseppeconte,World Affairs,Giuseppe Conte
 giveaway,Deals and Shopping,
 giveback,Charity and Nonprofits,
@@ -18473,7 +18510,7 @@ glowupseason,Self Improvement,
 glowuptips,Beauty (General),
 glowymakeup,Makeup,
 glowyskin,Skincare,
-glp1,Weight Loss,
+glp1,Weight Loss,GLP-1 receptor agonist
 glp1community,Weight Loss,
 glp1forweightloss,Weight Loss,
 glp1journey,Weight Loss,
@@ -18521,7 +18558,7 @@ goalkeepertraining,Football (Soccer),
 goals,FILLER,
 goalsetting,Self Improvement,
 goarmy,Military,
-goat,Farm Life,
+goat,FILLER,
 goated,FILLER,
 goats,Farm Life,
 goatsoftiktok,Farm Life,
@@ -18760,6 +18797,7 @@ goofynfl,American Football,
 goofytrice,Work From Home,
 google,Technology,Google
 googleearth,Technology,Google Earth
+googlegemini,Artificial Intelligence,Gemini (chatbot)
 googlemaps,Technology,Google Maps
 goose,Birds,
 goosebumps,Halloween,
@@ -19079,7 +19117,7 @@ gretagerwig,Movies,Greta Gerwig
 gretavanfleet,Rock,Greta Van Fleet
 greven,Germany,
 grevenbroich,Germany,
-grey,Dogs,
+grey,FILLER,
 grey59,Hip Hop,
 grey59records,Music,
 greybull,TV Shows,Schitt's Creek
@@ -19157,6 +19195,8 @@ groceryshopping,Deals and Shopping,
 groceryshopwithme,Grocery and Retail Stores,
 grocerystore,Grocery and Retail Stores,
 grogu,Star Wars,Grogu
+grok,Artificial Intelligence,Grok (chatbot)
+grokai,Artificial Intelligence,Grok (chatbot)
 groom,Weddings,
 groomer,Dogs,
 groomersoftiktok,Pets,
@@ -19274,6 +19314,7 @@ gtatrolling,Grand Theft Auto,
 gtausa,Grand Theft Auto,
 gtav,Grand Theft Auto,Grand Theft Auto V
 gtavclips,Grand Theft Auto,
+gtavi,Grand Theft Auto,Grand Theft Auto VI
 gtavicecity,Video Games,Grand Theft Auto: Vice City
 gtaviral,Grand Theft Auto,Grand Theft Auto V
 gti,Cars,Volkswagen Golf GTI
@@ -19332,7 +19373,7 @@ guide,Genshin Impact,
 guidowesterwelle,World Affairs,Guido Westerwelle
 guilin,China,
 guilty,True Crime,
-guinea,Birds,
+guinea,Guinea,
 guineapig,Pets,Guinea pig
 guineapiglove,Pets,
 guineapigs,Pets,Guinea pig
@@ -19481,6 +19522,7 @@ h3h3productions,Influencers and YouTubers,H3H3 Productions
 h5sl8r,People and Personal Accounts,
 ha,FILLER,
 haaksbergen,Netherlands,
+haaland,Football (Soccer),Erling Haaland
 habesha,Ethiopia,
 habeshagirl,Ethiopia,
 habeshantiktok,Ethiopia,
@@ -19805,7 +19847,7 @@ hamzaxalowed🎵🎶❣️,Music,
 han,K-Pop,
 hanako,Anime,Toilet-Bound Hanako-kun
 hanakokun,Anime,Toilet-Bound Hanako-kun
-hand,Tattoos,
+hand,FILLER,
 handbag,"Bags, Watches and Accessories",
 handbagcollection,"Bags, Watches and Accessories",
 handbags,"Bags, Watches and Accessories",
@@ -20477,7 +20519,7 @@ hidradenitissuppurativa,Chronic Illness,Hidradenitis suppurativa
 hielo,Weather,
 hifi,Music,
 higadograso,Healthcare,
-high,Video Games,
+high,FILLER,
 highbloodpressure,Self Care,
 highclass,Trucks,
 highcountry,Trucks,
@@ -20824,6 +20866,7 @@ holleyperformance,Cars,Holley Performance Products
 hollister,Fashion,Hollister Co.
 holloween,Halloween,
 hollowknight,Video Games,Hollow Knight
+hollowknightsilksong,Video Games,Hollow Knight: Silksong
 hollyberrycookie,Video Games,Cookie Run: Kingdom
 hollysprinkle,People and Personal Accounts,
 hollyweird,Celebrities,
@@ -20915,6 +20958,7 @@ homeinspector,Real Estate,
 homeinspiration,Home Decor,
 homeinspo,Home Decor,
 homeinterior,Home Decor,
+homelab,Technology,Home server
 homelander,TV Shows,Homelander
 homeless,News,
 homelessness,Los Angeles,
@@ -21425,6 +21469,7 @@ huey,Aviation,Bell UH-1 Iroquois
 hufflepuff,Harry Potter,
 hug,FILLER,
 huge,FILLER,
+huggingface,Artificial Intelligence,Hugging Face
 huggywuggy,Video Games,Huggy Wuggy
 hughbonneville,TV Shows,Hugh Bonneville
 hughdancy,Movies,Hugh Dancy
@@ -21595,7 +21640,7 @@ hypercars,Luxury and Supercars,
 hyperfixation,ADHD,
 hypergamingworld,Video Games,
 hypergamy,Relationships,
-hypermobileehlersdanlossyndrome,Chronic Illness,Ehlers–Danlos syndromes
+hypermobileehlersdanlossyndrome,Chronic Illness,Ehlers-Danlos syndromes
 hypermobility,Chronic Illness,
 hyperpigmentation,Skincare,Hyperpigmentation
 hyperpop,Pop Music,
@@ -21605,6 +21650,7 @@ hypevideo,American Football,
 hyphy,Hip Hop,
 hypnosis,Comedy,
 hypothyroidism,Healthcare,Hypothyroidism
+hyrox,Fitness,Hyrox
 hyrulewarriorsageofcalamity,Video Games,Hyrule Warriors: Age of Calamity
 hyundai,Cars,Hyundai Motor Company
 hyunjin,K-Pop,Stray Kids
@@ -21637,7 +21683,7 @@ ibeyi,Music,Ibeyi
 ibipora,Brazil,
 ibirama,Brazil,
 ibispaint,Digital Art,ibisPaint
-ibispaintx,Digital Art,Ibis Paint
+ibispaintx,Digital Art,ibisPaint
 ibombshell,Gossip and Drama,
 ibrahimović,Football (Soccer),Zlatan Ibrahimović
 ibrahimtraore,World Affairs,Ibrahim Traoré
@@ -21801,6 +21847,7 @@ ikonpass,Skiing and Snowboarding,
 il,Illinois,
 ilfracombe,England,
 ilhanomar,US Politics,Ilhan Omar
+iliatopuria,Martial Arts,Ilia Topuria
 iligan,Philippines,
 illegal,Law,
 illegalimmigrants,Immigration,
@@ -21974,6 +22021,7 @@ independent,News,
 independentartist,Music,
 independentwoman,Women,
 indepthtech,Technology,
+indexfunds,Investing,Index fund
 india,India,
 indian,India,
 indiana,Indiana,
@@ -22607,8 +22655,8 @@ itstime,Christmas,
 itstimetoeat,Desserts and Sweets,
 itsupport,Technology,
 ittakes2,Video Games,It Takes Two
-itzy,K-Pop,Itzy
-itzy_borntobe,K-Pop,Itzy
+itzy,K-Pop,ITZY
+itzy_borntobe,K-Pop,ITZY
 iu,K-Pop,IU (singer)
 iui,Pregnancy,
 iuka,Mississippi,
@@ -22633,6 +22681,7 @@ ivfwarrior,Pregnancy,In vitro fertilisation
 ivix3,People and Personal Accounts,
 ivori,People and Personal Accounts,
 ivory,FILLER,
+ivorycoast,Ivory Coast,
 ivy,Beyonce,Ivy Park
 ivyleague,College Life,
 ivyqueen,Reggaeton,Ivy Queen
@@ -22648,7 +22697,7 @@ iykyk,Memes and Internet Slang,
 izuku,Anime,Izuku Midoriya
 izukumidoriya,Anime,My Hero Academia
 izzy,Relationships,
-j,Music,
+j,FILLER,
 j2krisp,People and Personal Accounts,
 ja,Basketball,Ja Morant
 jaan,Music,
@@ -22671,7 +22720,7 @@ jackhughes,Hockey,Jack Hughes
 jackhughes86,Hockey,Jack Hughes
 jackhughesedit,Hockey,Jack Hughes
 jackie,People and Personal Accounts,
-jackieandshadow,Birds,Bald eagle
+jackieandshadow,Birds,Bald Eagle
 jackieandshadow2025,Birds,
 jackiechan,Martial Arts,Jackie Chan
 jackiegillette,People and Personal Accounts,
@@ -22740,7 +22789,7 @@ jake,K-Pop,
 jakeandjohnnie,Influencers and YouTubers,
 jakebrake,Trucking,
 jakedezgolf,Golf,
-jakeenhypen,K-Pop,Enhypen
+jakeenhypen,K-Pop,ENHYPEN
 jakegyllenhaal,Movies,Jake Gyllenhaal
 jakekiszka,Rock,Jake Kiszka
 jakepaul,Boxing,Jake Paul
@@ -23544,7 +23593,7 @@ juggalo,Goth and Alt Style,
 juggtok,Memes and Internet Slang,
 juice,Hip Hop,Juice WRLD
 juicewrld,Hip Hop,Juice WRLD
-juicewrld999,Hip Hop,Juice Wrld
+juicewrld999,Hip Hop,Juice WRLD
 juicewrldfan,Hip Hop,Juice WRLD
 juicing,Healthy Eating,
 juicingforhealth,Healthy Eating,
@@ -23690,7 +23739,7 @@ jynxzifunnymoments,Game Streaming,Jynxzi
 jyp,K-Pop,JYP Entertainment
 jypentertainment,K-Pop,JYP Entertainment
 jésus,Christianity,Jesus
-k,Photography,
+k,FILLER,
 k10,Trucks,
 k12,Pop Music,K-12 (album)
 k12melaniemartinez,Pop Music,Melanie Martinez
@@ -23871,7 +23920,7 @@ katiemaloney,Reality TV,Katie Maloney
 katniss,Movies,Katniss Everdeen
 katnisseverdeen,Movies,Katniss Everdeen
 katrinakaif,Movies,Katrina Kaif
-katseye,K-Pop,KATSEYE
+katseye,Pop Music,Katseye
 katsu,Asian Food,Katsu
 katsucon,Anime,
 katsucon2025,Anime,Katsucon
@@ -23925,6 +23974,7 @@ kc,American Football,Kansas City Chiefs
 kcacross,Sports (General),
 kcacrosscountry,Sports (General),Cross country running
 kcchiefs,American Football,Kansas City Chiefs
+kcd2,Video Games,Kingdom Come: Deliverance II
 kcfood,Kansas City,
 kcfoodie,Restaurants and Food Reviews,
 kclocal,Kansas City,
@@ -24248,6 +24298,7 @@ kingcounty,Barbers and Haircuts,
 kingcrab,Seafood,King crab
 kingdaka,Theme Parks,Kingda Ka
 kingdom,Christianity,
+kingdomcomedeliverance2,Video Games,Kingdom Come: Deliverance II
 kingdomhearts,Video Games,Kingdom Hearts
 kingdomheartsiii,Video Games,Kingdom Hearts III
 kingdomspouse,Christianity,
@@ -24518,6 +24569,7 @@ kpopconcert,Concerts and Festivals,
 kpopcover,K-Pop,
 kpopdance,K-Pop,
 kpopdancecover,K-Pop,
+kpopdemonhunters,Movies,KPop Demon Hunters
 kpopedit,K-Pop,
 kpoper,K-Pop,
 kpopers,K-Pop,
@@ -24584,6 +24636,7 @@ ktm,Dirt Bikes and ATVs,KTM
 ktown,Los Angeles,
 ktownla,Los Angeles,"Koreatown, Los Angeles"
 ku,Books,
+kubernetes,Coding and Software,Kubernetes
 kublaikhantx,Metal,
 kubota,Farm Life,Kubota Corporation
 kuciak,People and Personal Accounts,
@@ -24648,7 +24701,7 @@ kyrie,Basketball,Kyrie Irving
 kyrieirving,Basketball,Kyrie Irving
 kyzyl,Russia,
 képes,People and Personal Accounts,
-l,Comedy,
+l,FILLER,
 l5p,Trucks,
 l5pduramax,Trucks,
 la,Los Angeles,
@@ -24692,7 +24745,7 @@ labyrinth,Movies,Labyrinth (film)
 lacasadelosfamosos,Reality TV,
 lacasadelosfamososallstars,Reality TV,La Casa de los Famosos
 lacasadelosfamososcol,Reality TV,La Casa de los Famosos
-lacasadelosfamososcolombia,Reality TV,La casa de los famosos
+lacasadelosfamososcolombia,Reality TV,La Casa de los Famosos
 lacasadelosfamososmx,Reality TV,La Casa de los Famosos
 lace,Wigs and Extensions,
 lacefrontal,Wigs and Extensions,
@@ -25131,6 +25184,7 @@ latte,Coffee,
 latteart,Coffee,
 latto,Hip Hop,Latto
 latto777,Hip Hop,Latto
+latvia,Latvia,
 lauderhill,Florida,Lauderhill
 laufey,Pop Music,Laufey (singer)
 laugh,Comedy,
@@ -25376,6 +25430,7 @@ leeknow,K-Pop,Stray Kids
 leeknowedit,K-Pop,Lee Know
 leeminho,K-Pop,
 leepriest,Fitness,Lee Priest
+leetcode,Coding and Software,LeetCode
 leetonia,Ohio,
 leezeldin,US Politics,Lee Zeldin
 lefkara,Cyprus,
@@ -25404,7 +25459,7 @@ legendary,FILLER,
 legendofkorra,Cartoons,The Legend of Korra
 legendofzelda,Video Games,The Legend of Zelda
 legends,Paranormal and Ghosts,
-legendsneverdie,Hip Hop,Juice Wrld
+legendsneverdie,Hip Hop,Juice WRLD
 leggings,Fashion,
 legitimo,Dance,
 lego,Lego,
@@ -25505,6 +25560,7 @@ lessonslearned,Self Improvement,
 lestwins,Dance,
 letdown,FILLER,
 letgo,Relationships,
+lethalcompany,Video Games,Lethal Company
 lethbridge,Alberta,
 lethimcook,Memes and Internet Slang,
 letitgo,Disney,Let It Go
@@ -25608,6 +25664,7 @@ lib,Reality TV,Love Is Blind
 liberal,US Politics,
 liberals,US Politics,
 liberatehaiti,Haiti,
+liberia,Liberia,
 liberiantiktok,Liberia,
 libero,Volleyball,Libero (volleyball)
 libertad,World Affairs,
@@ -25900,7 +25957,7 @@ liquidblush,Makeup,
 liquor,Cocktails and Drinks,
 lirik,Game Streaming,Lirik
 lirycs,Music,
-lisa,K-Pop,Blackpink
+lisa,K-Pop,BLACKPINK
 lisablackpink,K-Pop,BLACKPINK
 lisachella,K-Pop,Lisa
 lisafrank,Toys and Collectibles,Lisa Frank
@@ -26048,9 +26105,13 @@ lizzygrant,Pop Music,Lana Del Rey
 lizzymcalpine,Music,Lizzy McAlpine
 ljudmila,People and Personal Accounts,
 llados,People and Personal Accounts,
+llama,Artificial Intelligence,Llama (language model)
+llama3,Artificial Intelligence,Llama (language model)
 llc,Small Business,
 llj,Hip Hop,
 lljw,Hip Hop,Juice WRLD
+llm,Artificial Intelligence,Large language model
+llms,Artificial Intelligence,Large language model
 llorar,FILLER,
 lloyd,Music,
 lluvia,Weather,
@@ -26725,6 +26786,7 @@ luukfokkema,People and Personal Accounts,
 luv,FILLER,
 luwyx,People and Personal Accounts,
 lux,Luxury Lifestyle,
+luxembourg,Luxembourg,
 luxury,Luxury Lifestyle,
 luxuryapartment,Apartments and Renting,
 luxuryapartments,Apartments and Renting,
@@ -27258,6 +27320,7 @@ manifestvourex,Witchcraft,
 manifestyourdreams,Manifestation,
 manipulation,Relationships,
 manipulator,Relationships,
+manitoba,Manitoba,
 manjeayisyen,Cooking,
 manjelakay,Cooking,
 manki,Pakistan,
@@ -27414,6 +27477,7 @@ mariobros,Video Games,Super Mario Bros.
 mariodraghi,World Affairs,Mario Draghi
 mariofan,People and Personal Accounts,
 mariokart,Nintendo,Mario Kart
+mariokartworld,Nintendo,Mario Kart World
 mariolunafootball,American Football,
 marioncotillard,Movies,Marion Cotillard
 marionoutdoors,Hiking,
@@ -27751,7 +27815,7 @@ maybach,Luxury and Supercars,Maybach
 maybelline,Makeup,Maybelline
 mayday,Aviation,
 mayhem,Pop Music,Mayhem (Lady Gaga album)
-mayo,Christianity,
+mayo,Cooking,Mayonnaise
 mayor,US Politics,
 mayoreo,Small Business,
 maythe4th,Star Wars,
@@ -27805,6 +27869,7 @@ mcm,Interior Design,Mid-century modern
 mcmanus,Animal Rescue,
 mcnulty,TV Shows,The Wire
 mco,Orlando,Orlando International Airport
+mcp,Coding and Software,Model Context Protocol
 mcpe,Minecraft,
 mcphee,People and Personal Accounts,
 mcqueen,Cars,Lightning McQueen
@@ -27963,6 +28028,7 @@ mehndiart,Art,Mehndi
 mehndidance,Dance,
 mehndidesign,Art,Mehndi
 mehndinight,Weddings,Mehndi
+meirl,Memes and Internet Slang,
 mejalo,Dance,
 mejor,FILLER,
 mejoramiga,Friendship,
@@ -28483,6 +28549,7 @@ midfadedcut,Barbers and Haircuts,
 midjourney,Artificial Intelligence,Midjourney
 midjourneyai,Artificial Intelligence,Midjourney
 midjourneyart,Artificial Intelligence,Midjourney
+midjourneyv6,Artificial Intelligence,Midjourney
 midland,Texas,"Midland, Texas"
 midlandtx,Texas,
 midlife,Women,
@@ -28919,6 +28986,7 @@ misteriotarot,Tarot,
 mistersoftee,Desserts and Sweets,Mister Softee
 mistery,Storytime,
 misthil,People and Personal Accounts,
+mistral,Artificial Intelligence,Mistral AI
 mistree_ismailshah,People and Personal Accounts,
 mistress,Relationships,
 misty,People and Personal Accounts,
@@ -29048,6 +29116,8 @@ mobilitymatters,Physical Therapy,
 mobilitytraining,Fitness,
 mobpsycho,Anime,Mob Psycho 100
 mobpsycho100,Anime,Mob Psycho 100
+mobwife,Fashion,
+mobwifeaesthetic,Fashion,
 moby,Electronic Music,Moby
 mocha,Coffee,
 mochi,Desserts and Sweets,Mochi
@@ -29105,7 +29175,7 @@ modernsalon,Hair,
 modernswing,Dance,
 modernwarfare,Call of Duty,
 modernwarfare2,Call of Duty,Call of Duty: Modern Warfare II
-modernwarfare3,Call of Duty,Call of Duty: Modern Warfare 3
+modernwarfare3,Call of Duty,Call of Duty: Modern Warfare III
 modernwedding,Weddings,
 modeselektor,Electronic Music,Modeselektor
 modest,Fashion,
@@ -29126,6 +29196,7 @@ mofongo,Cooking,Mofongo
 mofy,TV Shows,Modern Family
 mog,Weddings,
 mogged,FILLER,
+mogging,Memes and Internet Slang,
 mogwai,Rock,Mogwai
 mohawk,Barbers and Haircuts,
 mohawke,Electronic Music,Hudson Mohawke
@@ -29316,12 +29387,12 @@ montereybayaquarium,Oceans and Marine Life,Monterey Bay Aquarium
 montereycalifornia,California,
 monterrey,Mexico,Monterrey
 montessori,Education,Montessori education
+montevideo,Uruguay,Montevideo
 montezdedurango,Regional Mexican Music,Montez de Durango
 montgomery,Alabama,"Montgomery, Alabama"
 montgomeryalabama,Alabama,"Montgomery, Alabama"
 month,FILLER,
 months,Babies,
-montivideo,Uruguay,
 montpellier,Music,
 montreal,Quebec,Montreal
 montrealcanadiens,Hockey,Montreal Canadiens
@@ -29564,7 +29635,7 @@ mouthsounds,ASMR,
 mouthwashing,Video Games,Mouthwashing
 mouthwashinggame,Video Games,Mouthwashing
 mouthwatering,Cooking,
-move,Military,
+move,FILLER,
 moveforward,Self Improvement,
 movein,Moving,
 moveinday,Moving,
@@ -30095,7 +30166,7 @@ méxico,Mexico,
 místicotarot,Tarot,
 música,Music,
 mühlhausen,Germany,
-n,Immigration,
+n,FILLER,
 n54,Cars,
 n55,Cars,BMW N55 engine
 n64,Nintendo,Nintendo 64
@@ -30550,7 +30621,7 @@ neckpainrelief,Physical Therapy,
 necktattoo,Tattoos,
 necroxx,People and Personal Accounts,
 nedved,Football (Soccer),Pavel Nedvěd
-need,Theme Parks,
+need,FILLER,
 needforbreed,Fashion,
 needforspeed,Video Games,Need for Speed
 needforspeedheat,Video Games,Need for Speed Heat
@@ -30943,6 +31014,7 @@ nextdoormusician,Singing,
 nextgen,FILLER,
 nextgeneration,Ethiopia,
 nextgengaming,Video Games,
+nextjs,Coding and Software,Next.js
 nextlevel,FILLER,
 nextleveldish,Cooking,Next Level Chef
 nextlevelgaming,Video Games,
@@ -31434,7 +31506,7 @@ northwestterritories,Northwest Territories,
 norwalk,Connecticut,
 norway,Norway,
 nosabo,Comedy,
-nose,ASMR,
+nose,FILLER,
 nosejob,Cosmetic Surgery,
 nosepiercing,Piercings and Body Jewelry,
 nosferatu,Movies,Nosferatu
@@ -31458,6 +31530,7 @@ notarypublic,Immigration,
 notblaunt2,People and Personal Accounts,
 notdeanquitefrankly,People and Personal Accounts,
 notebook,Crafts,
+notebooklm,Artificial Intelligence,NotebookLM
 notenoughnelsons,Cheerleading,
 noterindas,Christianity,
 notes,Studying,
@@ -31569,6 +31642,7 @@ numerology,Spirituality,
 numerology101,Spirituality,
 numetal,Metal,Nu metal
 nuna,Babies,
+nunavut,Nunavut,
 nuneaton,England,
 nunu,Reality TV,Natalie Nunn
 nupe,College Life,
@@ -31835,7 +31909,7 @@ obiwan,Star Wars,Obi-Wan Kenobi
 obiwankenobi,Star Wars,Obi-Wan Kenobi
 obj,American Football,Odell Beckham Jr.
 objectshow,Animation,Inanimate Insanity
-objectshowcommunity,Animation,Object Show
+objectshowcommunity,Animation,Object Shows
 objectshows,Animation,Object Shows
 oblivion,Video Games,The Elder Scrolls IV: Oblivion
 oblock,Hip Hop,
@@ -32051,7 +32125,7 @@ olaflex,Hair,Olaplex
 olafmindset,Disney,Olaf (Frozen)
 olafur,Music,Ólafur Arnalds
 olaplex,Hair,Olaplex
-old,Classic Cars,
+old,FILLER,
 oldbodystyle,Trucks,
 oldbutgold,Nostalgia,
 oldcar,Classic Cars,
@@ -32147,6 +32221,7 @@ oliviarodrigoguts,Pop Music,Olivia Rodrigo
 oliviarodrigosour,Pop Music,Olivia Rodrigo
 oliviathirlby,Movies,Olivia Thirlby
 oliviawilde,Movies,Olivia Wilde
+ollama,Artificial Intelligence,Ollama
 ollirehn,People and Personal Accounts,
 oloobbatalany,Spirituality,
 olympia,Bodybuilding,Mr. Olympia
@@ -32304,6 +32379,7 @@ opal,"Rocks, Minerals and Treasure Hunting",Opal
 ope,FILLER,
 open,Unboxing,
 openai,Artificial Intelligence,OpenAI
+openaisora,Artificial Intelligence,Sora (text-to-video model)
 openfloorplan,Real Estate,
 openhouse,Real Estate,
 openigloo,Apartments and Renting,
@@ -32505,6 +32581,7 @@ osha,Herbalism and Natural Remedies,
 oshaifa,Spirituality,Ifá
 oshas,Spirituality,Orisha
 oshawa,Ontario,
+oshinoko,Anime,Oshi no Ko
 oshkosh,Aviation,
 oshosi,Spirituality,Ochosi
 oshun,Spirituality,Oshun
@@ -32694,11 +32771,12 @@ oysters,Seafood,Oyster
 oz,Theatre and Musicals,Wicked (musical)
 ozark,TV Shows,Ozark
 ozarks,Nature and Scenery,
+ozempic,Weight Loss,Semaglutide
 ozuna,Reggaeton,Ozuna
 ozyorny,Russia,
 ozzyosbourne,Metal,Ozzy Osbourne
 ozzyxlemur,People and Personal Accounts,
-p,Music,
+p,FILLER,
 p1ece,People and Personal Accounts,
 p1h,K-Pop,P1Harmony
 p1harmony,K-Pop,P1Harmony
@@ -32746,6 +32824,7 @@ paddleboard,Boating and Sailing,
 paddleboarding,Boating and Sailing,
 paddys,FILLER,
 paddyspub,Memes and Internet Slang,
+padel,Tennis,Padel
 paderborn,Germany,
 padfoot,Harry Potter,Sirius Black
 padme,Star Wars,Padmé Amidala
@@ -32774,7 +32853,7 @@ paigedesorbo,Reality TV,Paige DeSorbo
 paigeshaughnessy,People and Personal Accounts,
 paimon,Genshin Impact,Paimon
 pain,Mental Health,
-painhub,Adult and Suggestive Content,
+painhub,Fitness,
 painmanagement,Medicine,Pain management
 painrelief,Physical Therapy,
 paint,Painting,
@@ -32858,6 +32937,7 @@ palomino,Horses,Palomino
 palops🇦🇴🇲🇿🇸🇹🇨🇻🇬🇼,Africa,
 palops🇲🇿🇨🇻🇬🇼🇧🇷🇵🇹🇦🇴🇰🇳🇸🇹🇹🇱,Africa,
 palosverdes,California,
+palworld,Video Games,Palworld
 pamelaanderson,Celebrities,Pamela Anderson
 pampers,Babies,Pampers
 pan,Mexican Food,Pan dulce
@@ -33072,9 +33152,9 @@ parrotsoftiktok,Birds,Parrot
 part,FILLER,
 part1,FILLER,
 part2,FILLER,
-part3,Storytime,
+part3,FILLER,
 part4,FILLER,
-part5,Movies,
+part5,FILLER,
 parte,FILLER,
 parte1,FILLER,
 parte2,FILLER,
@@ -33294,7 +33374,7 @@ pcbuild,Technology,
 pcgamer,Video Games,
 pcgaming,Video Games,PC gaming
 pch,California,Pacific Coast Highway
-pcos,Healthcare,Polycystic Ovary Syndrome
+pcos,Healthcare,Polycystic ovary syndrome
 pcosawareness,Healthcare,Polycystic ovary syndrome
 pcosdiet,Chronic Illness,Polycystic ovary syndrome
 pcosfighter,Healthcare,Polycystic ovary syndrome
@@ -33376,6 +33456,7 @@ peelandstick,Home Decor,
 peeples,Movies,
 peeps,Easter,
 peetamellark,Movies,Peeta Mellark
+peggygou,Electronic Music,Peggy Gou
 pegulaicearena,Skating,Pegula Ice Arena
 peinado,Hair,
 peinados,Hair,
@@ -33521,6 +33602,8 @@ permisodetrabajo,Immigration,Work permit
 permisodetrabajousa,Immigration,
 peronoteenamores,Regional Mexican Music,
 peronoteenamorestour2024,Concerts and Festivals,
+perplexity,Artificial Intelligence,Perplexity AI
+perplexityai,Artificial Intelligence,Perplexity AI
 perreo,Reggaeton,
 perrijos,Dogs,
 perris,California,"Perris, California"
@@ -33565,7 +33648,7 @@ personas,FILLER,
 perspectivatarot,Tarot,
 perspective,Self Improvement,
 pert,FILLER,
-perte,Italy,
+perte,FILLER,
 perteeee,Memes and Internet Slang,
 peru,Peru,
 peruana,Peru,
@@ -33950,7 +34033,7 @@ pinkblush,Makeup,
 pinkbow,"Bags, Watches and Accessories",
 pinkcake,Baking,
 pinkcar,Cars,
-pinkchella,K-Pop,Blackpink
+pinkchella,K-Pop,BLACKPINK
 pinkchristmas,Christmas,
 pinkcore,Sanrio and Kawaii,
 pinkdecor,Home Decor,
@@ -34040,7 +34123,7 @@ pita,Cooking,
 pitbike,Dirt Bikes and ATVs,
 pitbull,Dogs,American Pit Bull Terrier
 pitbulllove,Dogs,American Pit Bull Terrier
-pitbullpuppy,Dogs,Pit bull
+pitbullpuppy,Dogs,Pit Bull
 pitbulls,Dogs,
 pitbullsoftiktok,Dogs,American Pit Bull Terrier
 pitcher,Baseball,
@@ -34054,7 +34137,7 @@ pitmix,Dogs,Pit Bull
 pitt,College Life,University of Pittsburgh
 pittie,Dogs,American Pit Bull Terrier
 pittielove,Dogs,
-pittiesofinstagram,Dogs,Pit bull
+pittiesofinstagram,Dogs,Pit Bull
 pittiesoftiktok,Dogs,American Pit Bull Terrier
 pittsburgh,Pennsylvania,
 pittsburghbarber,Barbers and Haircuts,
@@ -34250,7 +34333,7 @@ plies,Hip Hop,Plies
 pll,TV Shows,Pretty Little Liars
 plork,People and Personal Accounts,
 ploteovehicular,Car Detailing,
-plottwist,Relationships,
+plottwist,FILLER,
 pls,FILLER,
 plsblowthisup,FILLER,
 plsdontflop,FILLER,
@@ -34367,6 +34450,7 @@ pokemonedit,Pokemon,
 pokemonfan,Pokemon,
 pokemongo,Pokemon,
 pokemongodaily,Pokemon,Pokémon Go
+pokemonpocket,Pokemon,Pokémon Trading Card Game Pocket
 pokemonpulls,Pokemon,
 pokemonscarlet,Pokemon,Pokémon Scarlet and Violet
 pokemonscarletviolet,Pokemon,Pokémon Scarlet and Violet
@@ -34430,7 +34514,7 @@ polkcounty,Florida,
 pollen,Medicine,Pollen
 pollo,Mexican Food,
 polloasado,Mexican Food,
-pollofrito,Cooking,Fried chicken
+pollofrito,Cooking,Fried Chicken
 polo,Fashion,
 polog,Hip Hop,Polo G
 poloralphlauren,Fashion,Ralph Lauren Corporation
@@ -34489,8 +34573,8 @@ poodlemix,Dogs,Poodle
 poodlepuppy,Dogs,Poodle
 poodles,Dogs,
 poodlesoftiktok,Dogs,Poodle
-pooh,Disney,Winnie the Pooh
-poohbear,Disney,Winnie the Pooh
+pooh,Disney,Winnie-the-Pooh
+poohbear,Disney,Winnie-the-Pooh
 pookie,Memes and Internet Slang,
 pool,Swimming and Pools,
 poolbuilders,Swimming and Pools,
@@ -34503,7 +34587,7 @@ pools,Swimming and Pools,
 poolside,Summer,
 pooltime,Swimming and Pools,
 poop,Comedy,
-poor,Wildlife,
+poor,FILLER,
 poorcat,Cats,
 poordog,Dogs,
 poormonkey,Wildlife,
@@ -34715,7 +34799,7 @@ poultry,Farm Life,
 poundcake,Desserts and Sweets,Pound cake
 poundtown,Hip Hop,
 pouou,Cooking,
-pour,ASMR,
+pour,FILLER,
 pourtoi,FILLER,
 pourtoii,FILLER,
 pourtoiii,FILLER,
@@ -35312,6 +35396,7 @@ psychopath,Relationships,
 psyx,People and Personal Accounts,
 pt,Physical Therapy,
 pt2,FILLER,
+ptcgp,Pokemon,Pokémon Trading Card Game Pocket
 pti,Pakistan,Pakistan Tehreek-e-Insaf
 pti_zindabad,Pakistan,Pakistan Tehreek-e-Insaf
 ptiofficial,Pakistan,Pakistan Tehreek-e-Insaf
@@ -35532,7 +35617,7 @@ pypシ,FILLER,
 pyramid,Cheerleading,
 pyro,Video Games,
 python,Reptiles and Exotic Pets,
-q,Music,
+q,FILLER,
 q50,Cars,Infiniti Q50
 q60,Cars,Infiniti Q60
 qanda,Interviews and Q&A,
@@ -35577,7 +35662,7 @@ quebeccity,Quebec,Quebec City
 quebelleza,FILLER,
 quebradita,Dance,Quebradita
 quedawg,People and Personal Accounts,
-queen,TikTok Communities and Alliances,
+queen,FILLER,
 queenb,Beyonce,
 queenbee,Beyonce,
 queenbey,Beyonce,
@@ -35707,7 +35792,7 @@ qurantranslationurdu,Islam,Quran
 quranverses,Islam,
 qurban,Islam,Qurban
 qurbanali,People and Personal Accounts,
-r,Cars,
+r,FILLER,
 r1,Motorcycles,Yamaha YZF-R1
 r1m,Motorcycles,
 r2d2,Star Wars,R2-D2
@@ -36032,6 +36117,7 @@ ravioli,Cooking,Ravioli
 raw,Wrestling,Monday Night Raw
 rawalpindi,Pakistan,
 rawalpindiexpress,Cricket,Shoaib Akhtar
+rawdogging,Memes and Internet Slang,
 rawhair,Wigs and Extensions,
 rawhairextensions,Wigs and Extensions,
 rawlings,Baseball,Rawlings
@@ -36059,7 +36145,7 @@ razorbacks,College Sports,Arkansas Razorbacks
 razorcut,Hair,
 razorhaircut,Barbers and Haircuts,
 ražnatović,Music,Ceca (singer)
-rb,JDM and Tuner Cars,
+rb,R&B,
 rbd,Latin Music,RBD
 rbdforever,Latin Music,RBD
 rbdisback,Latin Music,RBD
@@ -36154,7 +36240,7 @@ realid,Travel,REAL ID
 realidad,FILLER,
 realism,Tattoos,
 realismtattoo,Tattoos,
-realistic,Parenting,
+realistic,FILLER,
 realisticgaming,Video Games,
 realisticmom,Parenting,
 realisticmomlife,Parenting,
@@ -36637,7 +36723,8 @@ repentance,Christianity,
 replay,Nostalgia,
 reply,Storytime,
 replytocomments,Storytime,
-repo,Trucks,
+repo,Video Games,R.E.P.O.
+repogame,Video Games,R.E.P.O.
 report,FILLER,
 reportcard,Education,
 reporter,News,
@@ -37458,6 +37545,7 @@ rotarystyle,Cars,Rotary engine
 rotc,Military,Reserve Officers' Training Corps
 rotenburg,Germany,
 rothenburg,Germany,
+rothira,Money and Personal Finance,Roth IRA
 roti,Cooking,Roti
 rotina,Day In My Life,
 rotisseriechicken,Cooking,Rotisserie chicken
@@ -37524,6 +37612,7 @@ rpnews,Cryptocurrency,XRP
 rptoday,Cryptocurrency,XRP
 rpupdate,Cryptocurrency,XRP
 rr,FILLER,
+rrsp,Money and Personal Finance,Registered Retirement Savings Plan
 rs,Cars,
 rs3,Cars,Audi RS 3
 rsv,Healthcare,Respiratory syncytial virus
@@ -37533,6 +37622,8 @@ rt,Muscle Cars,
 rtc,Theatre and Musicals,
 rtr,College Sports,Alabama Crimson Tide football
 rtte,Movies,
+rtx5080,Technology,GeForce 50 series
+rtx5090,Technology,GeForce 50 series
 rubbyperez,Latin Music,
 rubicon,Off-Roading,Jeep Rubicon
 rubikscube,Toys and Collectibles,Rubik's Cube
@@ -37593,6 +37684,8 @@ runthisup,Reality TV,
 runtok,Running,
 runtokcommunity,Running,
 runway,Modeling,
+runwaygen3,Artificial Intelligence,Runway (company)
+runwayml,Artificial Intelligence,Runway (company)
 runwaymodel,Modeling,
 runwaywalk,Modeling,
 runwithme,Running,
@@ -37631,6 +37724,7 @@ rustgame,Video Games,Rust (video game)
 rustic,Home Decor,
 rusticdecor,Home Decor,
 rusticwedding,Weddings,
+rustlang,Coding and Software,Rust (programming language)
 rusty,DIY,
 rustyn,People and Personal Accounts,
 ruta,Off-Roading,
@@ -37695,14 +37789,14 @@ rzrlife,Off-Roading,Polaris RZR
 rzrturbo,Off-Roading,Polaris RZR
 s,FILLER,
 s10,Trucks,Chevrolet S-10
-s1000rr,Motorcycles,BMW S1000RR
+s1000rr,Motorcycles,BMW S 1000 RR
 s13,JDM and Tuner Cars,Nissan 240SX
 s14,JDM and Tuner Cars,Nissan Silvia
 s14owners,Cars,Nissan Silvia
 s15life,Cars,Nissan Silvia
 s197,Muscle Cars,
 s197mustang,Muscle Cars,Ford Mustang
-s1k,Motorcycles,BMW S1000RR
+s1k,Motorcycles,BMW S 1000 RR
 s1krr,Motorcycles,BMW S 1000 RR
 s2,TV Shows,Squid Game
 s2000,JDM and Tuner Cars,Honda S2000
@@ -37789,7 +37883,7 @@ sadstory,Storytime,
 sadtok,FILLER,
 sadvibes,FILLER,
 safari,Wildlife,
-safe,Tattoos,
+safe,FILLER,
 safedriving,Cars,
 safehumsafeinternet,Self Defense and Safety,
 safepiercing,Piercings and Body Jewelry,
@@ -37855,6 +37949,7 @@ saintpaul,Minnesota,
 saints,American Football,New Orleans Saints
 saitama,Anime,Saitama (One-Punch Man)
 sajidwrites,People and Personal Accounts,
+sakamotodays,Anime,Sakamoto Days
 sakpase,Music,
 saksfifthavenue,Fashion,Saks Fifth Avenue
 sakura,Anime,
@@ -38245,6 +38340,7 @@ sasa,People and Personal Accounts,
 sasha,People and Personal Accounts,
 sashafierce,Beyonce,Sasha Fierce
 sashimi,Asian Food,Sashimi
+saskatchewan,Saskatchewan,
 saskatchewanroughriders,American Football,Saskatchewan Roughriders
 sasquatch,Paranormal and Ghosts,Bigfoot
 sassy,FILLER,
@@ -38738,7 +38834,7 @@ selenanetflix,TV Shows,Selena: The Series
 selenaquintanilla,Regional Mexican Music,Selena
 selenaquintanillafans,Regional Mexican Music,Selena
 selenaquintanillaperez,Regional Mexican Music,Selena
-selenarealmadrid,Football (Soccer),Real Madrid C.F.
+selenarealmadrid,Football (Soccer),Real Madrid CF
 selenator,Pop Music,Selena Gomez
 selenaylosdinos,Regional Mexican Music,Selena y Los Dinos
 self,FILLER,
@@ -38773,6 +38869,7 @@ selfgrowth,Self Improvement,
 selfgrowthjourney,Self Improvement,
 selfhealing,Self Care,
 selfhelp,Self Improvement,
+selfhosted,Technology,Self-hosting (web services)
 selfie,Photography,
 selfimprovement,Self Improvement,
 selfimprovementdaily,Self Improvement,
@@ -39005,11 +39102,12 @@ shadeseq,Hair,Redken
 shading,Drawing,
 shadow,Video Games,Shadow the Hedgehog
 shadowandjackie,Birds,
+shadowban,FILLER,
 shadowbanned,FILLER,
 shadowmilk,Video Games,Cookie Run: Kingdom
 shadowmilkcookie,Video Games,Cookie Run: Kingdom
 shadowofmordor,Video Games,Middle-earth: Shadow of Mordor
-shadowoftheerdtree,Video Games,Elden Ring
+shadowoftheerdtree,Video Games,Elden Ring: Shadow of the Erdtree
 shadowofthetombraider,Video Games,Shadow of the Tomb Raider
 shadowrun,Video Games,Shadowrun
 shadowsdietwice,Video Games,Sekiro: Shadows Die Twice
@@ -39214,8 +39312,8 @@ shimmer,FILLER,
 shimmy,TikTok Communities and Alliances,Kappa Alpha Psi
 shine,Car Detailing,
 shinebright,Jewelry,
-shinee,K-Pop,Shinee
-shineeworld,K-Pop,Shinee
+shinee,K-Pop,SHINee
+shineeworld,K-Pop,SHINee
 shineexshawol,K-Pop,SHINee
 shingekinokyojin,Anime,Attack on Titan
 shingles,Construction,
@@ -39257,6 +39355,7 @@ shoerepair,ASMR,
 shoes,Sneakers,
 shoestyle,Sneakers,
 shoeunboxing,Sneakers,
+shogun,TV Shows,Shōgun (2024 TV series)
 shoheiohtani,Baseball,Shohei Ohtani
 shoigu,World Affairs,Sergei Shoigu
 sholokhov,Books,Mikhail Sholokhov
@@ -39664,7 +39763,7 @@ sitiosantiguos,History,
 sitka,Alaska,
 sitkagear,Hunting,
 situationship,Relationships,
-six,Theatre and Musicals,SIX (musical)
+six,Theatre and Musicals,Six (musical)
 sixers,Basketball,Philadelphia 76ers
 sixflags,Theme Parks,Six Flags
 sixflagsgreatadventure,Theme Parks,Six Flags Great Adventure
@@ -39861,6 +39960,7 @@ sleephelp,ASMR,
 sleeping,ASMR,
 sleepingbeauty,Disney,
 sleepingwithsirens,Punk and Emo,Sleeping with Sirens
+sleepmaxxing,Self Care,
 sleepover,Parties and Events,
 sleeptoken,Metal,Sleep Token
 sleeptokenband,Metal,Sleep Token
@@ -39898,7 +39998,8 @@ slomo,Video Editing,
 slomw,People and Personal Accounts,
 slon,Breakups and Divorce,
 sloth,Wildlife,Sloth
-slow,Cars,
+slovenia,Slovenia,
+slow,FILLER,
 slowburn,Digital Art,
 slowcooker,Cooking,
 slowdance,Quinceaneras,
@@ -39991,7 +40092,7 @@ smarty,Memes and Internet Slang,
 smash,Video Games,Super Smash Bros.
 smashbros,Video Games,Super Smash Bros.
 smashburger,Fast Food,Smashburger
-smashburgers,Fast Food,Smash burger
+smashburgers,Fast Food,Smashburger
 smashcake,Baking,
 smashingpumpkins,Rock,The Smashing Pumpkins
 smashorpass,Relationships,
@@ -40073,7 +40174,7 @@ snakeguy,Reptiles and Exotic Pets,
 snakekeeper,Reptiles and Exotic Pets,
 snakeman,Reptiles and Exotic Pets,
 snakes,Reptiles and Exotic Pets,Snake
-snap,Storytime,
+snap,FILLER,
 snapback,Western Wear,
 snapchat,Trucks,
 snape,Harry Potter,Severus Snape
@@ -40254,7 +40355,7 @@ sofiathefirst,Cartoons,Sofia the First
 sofiavergara,TV Shows,Sofía Vergara
 sofistadium,Los Angeles,SoFi Stadium
 soflo,Florida,
-soft,ASMR,
+soft,FILLER,
 softaesthetic,Outfits,
 softail,Motorcycles,Harley-Davidson Softail
 softball,Softball,
@@ -40447,6 +40548,7 @@ sopranosedit,TV Shows,The Sopranos
 sopranosfamily,TV Shows,The Sopranos
 sopretty,FILLER,
 sora,Video Games,Sora (Kingdom Hearts)
+soraai,Artificial Intelligence,Sora (text-to-video model)
 soreal,FILLER,
 sorority,College Life,
 sororitycheck,College Life,
@@ -40606,6 +40708,7 @@ soyrebeldetour,Latin Music,RBD
 soyrebeldetour2023,Latin Music,RBD (band)
 soysabillon,Travel,
 sp,FILLER,
+sp500,Investing,S&P 500
 spa,Self Care,
 space,Space,
 spacefacts,Space,
@@ -40825,6 +40928,7 @@ splatoon3,Nintendo,Splatoon 3
 splice,Baking,
 split,Fitness,
 splitends,Hair,
+splitfiction,Video Games,Split Fiction
 splits,Fitness,
 splitscreenchallenge,Challenges,
 spn,TV Shows,Supernatural (American TV series)
@@ -41251,6 +41355,7 @@ steal,FILLER,
 stealth,Aviation,
 steam,Video Games,Steam (service)
 steamcleaning,Cleaning,
+steamdeck,Video Games,Steam Deck
 steamengine,Trains and Public Transit,Steam locomotive
 steamgifts,Video Games,
 steamlocomotive,Trains and Public Transit,Steam locomotive
@@ -41881,7 +41986,7 @@ sunlight,Nature and Scenery,
 sunn,Metal,
 sunnah,Islam,Sunnah
 sunny,FILLER,
-sunnyandgizmo,Birds,Bald eagle
+sunnyandgizmo,Birds,Bald Eagle
 sunnybush21,People and Personal Accounts,
 sunnychristinaaa,People and Personal Accounts,
 sunnyday,Summer,
@@ -42286,7 +42391,7 @@ szajna,People and Personal Accounts,
 szasos,R&B,SOS (SZA album)
 szatour,R&B,SZA
 szavka,Vlogs,
-t,Music,
+t,FILLER,
 t1d,Chronic Illness,Type 1 diabetes
 t1dlookslikeme,Chronic Illness,
 t20,Cricket,
@@ -42380,9 +42485,8 @@ talentotiktok,Music,
 talentshow,Reality TV,
 talesfromtheloop,TV Shows,Tales from the Loop
 talesofarise,Video Games,Tales of Arise
-talinn,Estonia,
 talk,FILLER,
-talking,Dogs,
+talking,FILLER,
 talkingbird,Birds,
 talkingcat,Cats,
 talkingdog,Dogs,
@@ -42390,12 +42494,13 @@ talkingparrot,Birds,
 talkingstage,Relationships,
 talkshow,TV Shows,
 talkurshxxtnene,Gossip and Drama,
-tall,Yoga,
+tall,FILLER,
 talladeganights,Movies,Talladega Nights: The Ballad of Ricky Bobby
 tallahassee,Florida,"Tallahassee, Florida"
 taller,FILLER,
 tallermecanico,Auto Mechanics,
 tallgirl,Women,
+tallinn,Estonia,Tallinn
 tallman,Yoga,
 tallow,Skincare,
 tallpeople,Yoga,
@@ -42640,7 +42745,7 @@ tatumriley,Movies,
 tatyana,People and Personal Accounts,
 taurasi,Basketball,Diana Taurasi
 tauro,Astrology and Zodiac,Taurus (astrology)
-tauro♉,Astrology and Zodiac,Taurus
+tauro♉,Astrology and Zodiac,Taurus (astrology)
 taurus,Astrology and Zodiac,Taurus (astrology)
 taurusgang,Astrology and Zodiac,
 taurusseason,Astrology and Zodiac,
@@ -43078,6 +43183,7 @@ tf,Movies,
 tf2,Video Games,Team Fortress 2
 tf2memes,Video Games,Team Fortress 2
 tfp,Movies,Transformers
+tfsa,Money and Personal Finance,Tax-Free Savings Account
 tg,Cheerleading,
 tgcf,Anime,
 tgif,FILLER,
@@ -44379,6 +44485,7 @@ tinglesounds,ASMR,
 tinhot,FILLER,
 tini,Music,
 tinkerbell,Disney,Tinker Bell
+tinnedfish,Cooking,
 tinnitus,Medicine,Tinnitus
 tinoreviews,Product Reviews,
 tint,Car Detailing,Window tinting
@@ -44461,7 +44568,7 @@ tjharrison03,People and Personal Accounts,
 tjmax,Deals and Shopping,TJ Maxx
 tjmaxx,Deals and Shopping,
 tjmaxxfinds,Deals and Shopping,
-tjmaxxhaul,Deals and Shopping,T.J. Maxx
+tjmaxxhaul,Deals and Shopping,TJ Maxx
 tjmaxxshopping,Deals and Shopping,TJ Maxx
 tjmaxxshopwithme,Deals and Shopping,TJ Maxx
 tk,FILLER,
@@ -44512,7 +44619,7 @@ tocalife,Video Games,
 tocalifeworld,Video Games,Toca Life World
 tocaroleplay,Video Games,Toca Boca
 tocaworld,Video Games,
-today,News,
+today,FILLER,
 todayilearned,Trivia and Facts,
 todayshow,TV Shows,Today (American TV program)
 todayslook,Outfits,
@@ -44566,7 +44673,7 @@ toga,Anime,Himiko Toga
 togahimiko,Anime,Himiko Toga
 together,Relationships,
 togetherforever,Relationships,
-togo,Restaurants and Food Reviews,
+togo,Togo,
 togolais228🇹🇬,Togo,
 toh,TV Shows,The Owl House
 tohedit,Cartoons,The Owl House
@@ -44628,7 +44735,7 @@ tommalinowski,People and Personal Accounts,
 tommielee,Reality TV,Tommie Lee
 tommy,Influencers and YouTubers,TommyInnit
 tommyhilfiger,Fashion,Tommy Hilfiger
-tommyinnit,Influencers and YouTubers,Tommyinnit
+tommyinnit,Influencers and YouTubers,TommyInnit
 tommylee,Rock,Tommy Lee
 tommyleejones,Movies,Tommy Lee Jones
 tommymiller,People and Personal Accounts,
@@ -44661,7 +44768,7 @@ tonioarmani,People and Personal Accounts,
 tontonpal,People and Personal Accounts,
 tony,People and Personal Accounts,
 tonyawards,Theatre and Musicals,Tony Awards
-tonyawardwinners,Theatre and Musicals,Tony Award
+tonyawardwinners,Theatre and Musicals,Tony Awards
 tonycrosbyy,People and Personal Accounts,
 tonyhawk,Skateboarding,Tony Hawk
 tonykelp,People and Personal Accounts,
@@ -44825,7 +44932,7 @@ towingandrecovery,Trucks,
 towingtiktok,Trucks,
 towlife,Trucks,
 towmater,Disney,Mater (Cars)
-town,Skating,
+town,FILLER,
 townhome,Real Estate,
 townhouse,Real Estate,
 towsonuniversity,College Life,Towson University
@@ -45220,6 +45327,9 @@ trendalert,FILLER,
 trendiing,FILLER,
 trendin,FILLER,
 trending,FILLER,
+trending2025,FILLER,
+trending2026,FILLER,
+trending2027,FILLER,
 trendingaudio,FILLER,
 trendingdance,Dance,
 trendinghair,Hair,
@@ -45433,7 +45543,7 @@ trucktok🔥,Trucks,
 truckvideos,Trucks,
 truco,Drawing,
 trucos,Life Hacks,
-true,Astrology and Zodiac,
+true,FILLER,
 trueblood,TV Shows,True Blood
 truecrime,True Crime,
 truecrimeallthetime,True Crime,
@@ -45830,6 +45940,7 @@ typebeat,Music,
 typeonediabetes,Chronic Illness,Type 1 diabetes
 typeonegative,Metal,Type O Negative
 typer,Cars,Honda Civic Type R
+typescript,Coding and Software,TypeScript
 typeshi,Comedy,
 typesoul,Roblox,Type Soul
 typing,ASMR,
@@ -45917,7 +46028,7 @@ ufosky,Paranormal and Ghosts,
 ufoキャッチャー,Paranormal and Ghosts,
 uga,College Sports,University of Georgia
 ugameplay,Video Games,
-uganda,Africa,Uganda
+uganda,Uganda,
 ugandatiktok,Uganda,
 ugc,Content Creation,
 ugccommunity,Content Creation,
@@ -46753,7 +46864,8 @@ venturacounty,California,"Ventura County, California"
 venturecapitaltok,Entrepreneurship,Venture capital
 venue,Weddings,
 venus,Space,Venus
-veo3,Artificial Intelligence,Veo 3
+veo,Artificial Intelligence,Veo (text-to-video model)
+veo3,Artificial Intelligence,Veo (text-to-video model)
 vera,People and Personal Accounts,
 veracruz,Mexico,Veracruz
 verafarmiga,Movies,Vera Farmiga
@@ -46847,6 +46959,7 @@ viarl,Video Editing,
 vibe,FILLER,
 vibeazwargshair,People and Personal Accounts,
 vibecheck,Tarot,
+vibecoding,Coding and Software,Vibe coding
 vibes,FILLER,
 vibess,LGBTQ,
 vibewithme,FILLER,
@@ -47102,7 +47215,7 @@ viralmakeup,Makeup,
 viralmemes,Memes and Internet Slang,
 viralmoment,FILLER,
 viralmoments,FILLER,
-viralmusic,FILLER,
+viralmusic,Music,
 viralmyvideo,FILLER,
 viralnails,Nails,
 viralnews,News,
@@ -47189,6 +47302,7 @@ visionaidstok,Disability and Accessibility,Assistive technology
 visionary,Spirituality,
 visionboard,Manifestation,
 visionimpairment,Disability and Accessibility,Visual impairment
+visionpro,Technology,Apple Vision Pro
 visit,Travel,
 visitarizona,Arizona,
 visitaustin,Austin,
@@ -47427,7 +47541,7 @@ vyp,People and Personal Accounts,
 vypシ,FILLER,
 vysokova,People and Personal Accounts,
 vzla,Venezuela,
-w,Cars,
+w,FILLER,
 w211,Cars,Mercedes-Benz W211
 w2e,Concerts and Festivals,
 w900,Trucking,Kenworth W900
@@ -47462,7 +47576,7 @@ waikikibeach,Hawaii,
 waist,Fitness,
 wait,FILLER,
 waiter,Careers and Jobs,
-waitforit,Theatre and Musicals,
+waitforit,FILLER,
 waiting,FILLER,
 waitingongod,Christianity,
 waitress,Careers and Jobs,
@@ -47480,6 +47594,7 @@ wakeup,FILLER,
 wakeupandmakeup,Makeup,
 waldorf,Maryland,
 waldoschmidt,People and Personal Accounts,
+wales,Wales,
 walgreens,Deals and Shopping,Walgreens
 wali,People and Personal Accounts,
 walima,Weddings,Walima
@@ -47633,7 +47748,7 @@ watchmework,Nails,
 watchtheyard,College Life,
 watchthis,FILLER,
 watchtillend,Comedy,
-watchtilltheend,Charity and Nonprofits,
+watchtilltheend,FILLER,
 watchtok,"Bags, Watches and Accessories",
 water,Nature and Scenery,
 waterbottle,Product Reviews,
@@ -47866,6 +47981,7 @@ weezy,Hip Hop,Lil Wayne
 wef,Horses,Winter Equestrian Festival
 weftextensions,Wigs and Extensions,
 wegotthis,FILLER,
+wegovy,Weight Loss,Semaglutide
 weho,Los Angeles,West Hollywood
 weight,Weight Loss,
 weightgain,Fitness,
@@ -47936,6 +48052,7 @@ wellsfargo,Money and Personal Finance,Wells Fargo
 welovetosmile,FILLER,
 weloveyou,Wildlife,
 weltwunder,Travel,
+wembanyama,Basketball,Victor Wembanyama
 wemby,Basketball,Victor Wembanyama
 wemissyou,Grief,
 wendelankiss,People and Personal Accounts,
@@ -48811,6 +48928,7 @@ wth,FILLER,
 wthelly,People and Personal Accounts,
 wtx,Texas,
 wuhluhwuh,LGBTQ,
+wukong,Video Games,Black Myth: Wukong
 wutang,Hip Hop,Wu-Tang Clan
 wutangclan,Hip Hop,Wu-Tang Clan
 wutheringwaves,Video Games,Wuthering Waves
@@ -49273,7 +49391,7 @@ yxz,Comedy,
 yxzcba,FILLER,
 yzf,Motorcycles,Yamaha YZF-R1
 yzxcba,FILLER,
-z,Cars,
+z,FILLER,
 z06,Cars,Chevrolet Corvette
 z06corvette,Cars,Chevrolet Corvette
 z28,Muscle Cars,Chevrolet Camaro
@@ -49356,6 +49474,7 @@ zendaya,Celebrities,Zendaya
 zenitsu,Anime,Zenitsu Agatsuma
 zenlesszonezero,Video Games,Zenless Zone Zero
 zentangle,Art,
+zepbound,Weight Loss,Tirzepatide
 zepetofyp,Video Games,Zepeto
 zero,Animation,Zero (The Nightmare Before Christmas)
 zerobaseone,K-Pop,ZEROBASEONE
@@ -49412,7 +49531,7 @@ zombie,Horror,
 zombieapocalypse,Horror,
 zombies,Call of Duty,Call of Duty: Zombies
 zombies4,Movies,
-zone,Skating,
+zone,FILLER,
 zoo,Wildlife,
 zooanimals,Wildlife,
 zookeeper,Wildlife,
@@ -49987,7 +50106,7 @@ zzz,Video Games,Zenless Zone Zero
 アメリカ生活vlog,United States,
 アメリカ留学,Education,
 カリフォルニアディズニー,Theme Parks,Disney California Adventure
-シ,Astrology and Zodiac,
+シ,FILLER,
 シ゚viral,FILLER,
 ツ,FILLER,
 ディズニー,Disney,
@@ -50030,8 +50149,8 @@ zzz,Video Games,Zenless Zone Zero
 방탄소년단,BTS,
 세븐틴,K-Pop,Seventeen (South Korean band)
 스트레이키즈,K-Pop,Stray Kids
-에이티즈,K-Pop,Ateez
-엔하이픈,K-Pop,Enhypen
+에이티즈,K-Pop,ATEEZ
+엔하이픈,K-Pop,ENHYPEN
 있지,K-Pop,ITZY
 추천,FILLER,
 트와이스,K-Pop,Twice
@@ -50049,7 +50168,7 @@ zzz,Video Games,Zenless Zone Zero
 🇭🇳🇲🇽,Comedy,
 🇭🇹,Haiti,
 🇯🇲,Jamaica,
-🇲🇽,FILLER,
+🇲🇽,Mexico,
 🇲🇽🇲🇽🇲🇽🇲🇽,Mexico,
 🇲🇽🇺🇸,FILLER,
 🇲🇽🏰,Mexico,
@@ -50057,10 +50176,10 @@ zzz,Video Games,Zenless Zone Zero
 🇳🇮,Nicaragua,
 🇵🇷,FILLER,
 🇺🇲,United States,
-🇺🇸,FILLER,
+🇺🇸,United States,
 🇺🇸🇲🇽,Latino Culture,
 🇺🇸🇺🇸,United States,
-🇺🇸🇺🇸🇺🇸,FILLER,
+🇺🇸🇺🇸🇺🇸,United States,
 🌈,FILLER,
 🌍,FILLER,
 🌎,FILLER,
@@ -50095,9 +50214,9 @@ zzz,Video Games,Zenless Zone Zero
 💀,FILLER,
 💀themissfits💀,TikTok Communities and Alliances,
 💋,FILLER,
-💔,FILLER,
+💔,Breakups and Divorce,
 💔💔,Breakups and Divorce,
-💔💔💔,FILLER,
+💔💔💔,Breakups and Divorce,
 💔🥀,FILLER,
 💔🥀😢💔🥀😢💔🥀😢💔🥀😢,FILLER,
 💕,FILLER,
@@ -50153,9 +50272,9 @@ zzz,Video Games,Zenless Zone Zero
 😱😱😱,FILLER,
 🙌,Christianity,
 🙏,FILLER,
-🙏🏻,Christianity,
+🙏🏻,FILLER,
 🙏🏼,FILLER,
-🙏🏼🙏🏼🙏🏼,Christianity,
+🙏🏼🙏🏼🙏🏼,FILLER,
 🙏🙏,FILLER,
 🙏🙏🙏,FILLER,
 🙏🙏🙏🙏,FILLER,
@@ -50180,3 +50299,23 @@ zzz,Video Games,Zenless Zone Zero
 🥺,FILLER,
 🥺🥺🥺,FILLER,
 🧿,FILLER,
+watchuntiltheend,FILLER,
+ngl,FILLER,
+tbh,FILLER,
+imo,FILLER,
+lowkey,FILLER,
+highkey,FILLER,
+literally,FILLER,
+actually,FILLER,
+honestly,FILLER,
+same,FILLER,
+deadass,FILLER,
+rofl,FILLER,
+sis,FILLER,
+girlie,FILLER,
+yesterday,FILLER,
+tomorrow,FILLER,
+bookmark,FILLER,
+linux,Coding and Software,Linux
+guitarpedals,Guitar,
+trailrun,Running,Trail running
